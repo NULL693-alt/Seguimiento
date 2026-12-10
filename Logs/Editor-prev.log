@@ -1,0 +1,966 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 18012)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 19028)
+VBCSCompiler prewarm took 85.62 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.10f1 (40e81493c67d) revision 4253716'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-NULL" at "2026-12-10T17:09:21.6129023Z"
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'es' Physical Memory: 32562 MB
+BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-10T17:09:21Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 3256, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.2.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              4c956b6783374dc9be2bfa0bb085d9e2
+  Correlation Id:          3ab1ea5383f7d6294e70757981d2675f
+  External correlation Id: 2427499180491055805
+  Machine Id:              XrM/IJPogLpwP8IQ+HbIud03sqQ=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-NULL" (connect: 0.00s, validation: 0.00s, handshake: 0.13s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-NULL-notifications" at "2026-12-10T17:09:21.7416441Z"
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated the access token NYbskhyjyF...
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 4674009696913-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.14s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.10f1\Editor\Unity.exe
+-projectpath
+C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza
+-acceptSoftwareTermsForThisRunOnly
+-useHub
+-hubIPC
+-cloudEnvironment
+production
+-licensingIpc
+LicenseClient-NULL
+-hubSessionId
+87e2f16b-09c0-40a1-bf0e-8bf3b4f6fda3
+-accessToken
+NYbskhyjyFW9Tor4h_gfLv1pLajUqoTEuHlyCIyFDuM004f
+Successfully changed project path to: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza
+C:/Users/NULL/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/4ce106f0-7249-41d6-93ec-9ea6d6bb52e8/3830e908-1f14-4a05-b2d2-3d28348d75b5/scratch-2026-12-06-a94f2f/Enemigo_LuisPlaza
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [3460]  Target information:
+
+Player connection [3460]  * "[IP] 192.168.0.2 [Port] 55504 [Flags] 2 [Guid] 2105752905 [EditorId] 2105752905 [Version] 1048832 [Id] WindowsEditor(7,NULL2006) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [3460]  * "[IP] 26.45.9.195 [Port] 55504 [Flags] 2 [Guid] 2105752905 [EditorId] 2105752905 [Version] 1048832 [Id] WindowsEditor(7,NULL2006) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [3460] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [3460] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-5712" after 0.2 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 0ad5884d98fc10da7a567feb35a4b6bb
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.10f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/NULL/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/4ce106f0-7249-41d6-93ec-9ea6d6bb52e8/3830e908-1f14-4a05-b2d2-3d28348d75b5/scratch-2026-12-06-a94f2f/Enemigo_LuisPlazaUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.10f1 (40e81493c67d)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.10f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/NULL/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/4ce106f0-7249-41d6-93ec-9ea6d6bb52e8/3830e908-1f14-4a05-b2d2-3d28348d75b5/scratch-2026-12-06-a94f2f/Enemigo_LuisPlaza/Assets
+[D3D12 Device Filter] Vendor Name: Intel
+[D3D12 Device Filter] Device Name: Intel(R) Arc(TM) B580 Graphics
+[D3D12 Device Filter] Driver Version: 32.0.101.8860
+[D3D12 Device Filter] Feature Level: 12.2
+[D3D12 Device Filter] Graphics Memory: 12118 MB
+[D3D12 Device Filter] Processor Count: 16
+[D3D12 Device Filter] Device Type: Discrete
+GfxDevice: creating device client; kGfxThreadingModeSplitJobs
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        Intel(R) Arc(TM) B580 Graphics (ID=0xe20b)
+    Vendor:          Intel
+    VRAM:            12118 MB
+    App VRAM Budget: 11349 MB
+    Driver:          32.0.101.8860
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.10f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.10f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.10f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.10f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56712
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.10f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.10f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.473817 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.453 seconds
+Domain Reload Profiling: 5603ms
+	BeginReloadAssembly (347ms)
+		CreateAndSetChildDomain (3ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (256ms)
+	initialDomainReloadingComplete (762ms)
+	LoadAllAssembliesAndSetupDomain (1778ms)
+		LoadAssemblies (345ms)
+		TypeCache.Refresh (1637ms)
+			TypeCache.ScanAssembly (1394ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (2454ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (172ms)
+			ProcessInitializeOnLoadAttributes (149ms)
+			ProcessInitializeOnLoadMethodAttributes (1281ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 30 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ide.rider@3.0.40 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.ide.rider@e4950c6d131b)
+    com.unity.ide.visualstudio@2.0.28 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.ide.visualstudio@b5edea5f33f4)
+    com.unity.inputsystem@1.20.0 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194)
+    com.unity.collab-proxy@2.13.6 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4)
+    com.unity.searcher@4.9.5 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.render-pipelines.universal@17.6.0 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.render-pipelines.universal@bb605c4bc710)
+    com.unity.ugui@2.6.0 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.ugui@e13c0366db78)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.modules.physics)
+    com.unity.render-pipelines.core@17.6.0 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.render-pipelines.core@edeb2f5104db)
+    com.unity.shadergraph@17.6.0 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.shadergraph@807b608040c3)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.test-framework@1.8.0 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.test-framework@01a8b42f9cf6)
+    com.unity.ext.nunit@2.1.0 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.graph-authoring@1.0.0 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.collections@c70d71c1212e)
+    com.unity.test-framework.performance@6.6.0 (location: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.test-framework.performance@816c370aad5b)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.02 seconds
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.10f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/NULL/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/4ce106f0-7249-41d6-93ec-9ea6d6bb52e8/3830e908-1f14-4a05-b2d2-3d28348d75b5/scratch-2026-12-06-a94f2f/Enemigo_LuisPlaza
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.10f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.10f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.componentmodel.composition has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.10f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll"
+ExitCode: 0 Duration: 0s872ms
+[633/802    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.79 seconds), 1 items updated, 802 evaluated
+AssetDatabase: script compilation time: 2.219163s
+Total cache size 24125724
+Total cache size after purge 24125724, took 00:00:00.1068107
+Begin MonoManager ReloadAssembly
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Lib\Editor\Unity.Plastic.Newtonsoft.Json.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00054] in <a00644a855d2414893227ff267354e9d>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00006] in <a00644a855d2414893227ff267354e9d>:0 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+Error detecting Visual Studio installations: System.ComponentModel.Win32Exception (0x80004005): ApplicationName='C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.ide.visualstudio@b5edea5f33f4\Editor\VSWhere\vswhere.exe', CommandLine='-prerelease -format json', CurrentDirectory='', Native error= El sistema no puede encontrar el archivo especificado.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+Microsoft.Unity.VisualStudio.Editor.VisualStudioEditor:DiscoverInstallations () (at ./Library/PackageCache/com.unity.ide.visualstudio@b5edea5f33f4/Editor/VisualStudioEditor.cs:73)
+Microsoft.Unity.VisualStudio.Editor.AsyncOperation`1<System.Collections.Generic.Dictionary`2<string, Microsoft.Unity.VisualStudio.Editor.IVisualStudioInstallation>>:<Run>b__8_0 (object) (at ./Library/PackageCache/com.unity.ide.visualstudio@b5edea5f33f4/Editor/AsyncOperation.cs:42)
+System.Threading.QueueUserWorkItemCallback:WaitCallback_Context (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.QueueUserWorkItemCallback:System.Threading.IThreadPoolWorkItem.ExecuteWorkItem ()
+System.Threading.ThreadPoolWorkQueue:Dispatch ()
+System.Threading._ThreadPoolWaitCallback:PerformWaitCallback ()
+
+(Filename: ./Library/PackageCache/com.unity.ide.visualstudio@b5edea5f33f4/Editor/VisualStudioEditor.cs Line: 73)
+
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 59.61 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar' threw an exception. ---> System.IO.DirectoryNotFoundException: Could not find a part of the path "C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Lib\Editor\localization\plastic-gui.en.txt"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean isAsync, System.Boolean anonymous) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess)
+  at Codice.Utils.LocalizationTranslator`1+FromTxt[T].GetTranslationsFromFile (System.String file, System.Boolean bLogExceptions) [0x0001e] in <fb1d2a5292364582990246a47acfa372>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFileOnDir (System.String localizationDirPath, System.String fileName, System.String culture) [0x00083] in <fb1d2a5292364582990246a47acfa372>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFile (System.String fileName, System.String culture) [0x00006] in <fb1d2a5292364582990246a47acfa372>:0 
+  at PlasticGui.PlasticLocalization.GetTranslator (System.String fileName, System.String culture) [0x0000e] in <fb1d2a5292364582990246a47acfa372>:0 
+  at PlasticGui.PlasticLocalization.GetString (PlasticGui.PlasticLocalization+Name name) [0x00001] in <fb1d2a5292364582990246a47acfa372>:0 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbarButtonData.BuildDefault () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\UVCSToolbarButtonData.cs:17 
+  at Unity.PlasticSCM.Editor.Toolbar.ToolbarController..ctor (Unity.PlasticSCM.Editor.UVCSPlugin uvcsPlugin) [0x00060] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\ToolbarController.cs:445 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\UVCSToolbar.cs:12 
+   --- End of inner exception stack trace ---
+  at Assets.Plugins.PlasticSCM.Editor.Toolbar.UVCSToolbarBoostrap..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UnityInternals\UVCSToolbarBoostrap.cs:15 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
+
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.147 seconds
+Domain Reload Profiling: 2868ms
+	BeginReloadAssembly (400ms)
+		DisableScriptedObjects (72ms)
+		CreateAndSetChildDomain (89ms)
+	RebuildCommonClasses (14ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (108ms)
+	LoadAllAssembliesAndSetupDomain (1179ms)
+		LoadAssemblies (619ms)
+		TypeCache.Refresh (421ms)
+			TypeCache.ScanAssembly (409ms)
+		AnalyzeDomain (73ms)
+			BuildScriptInfoCaches (66ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (1148ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (122ms)
+			ProcessInitializeOnLoadAttributes (323ms)
+			ProcessInitializeOnLoadMethodAttributes (93ms)
+			AfterProcessingInitializeOnLoad (13ms)
+		AwakeInstancesAfterBackupRestoration (33ms)
+Starting new worker id: 0 with log in C:/Users/NULL/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/4ce106f0-7249-41d6-93ec-9ea6d6bb52e8/3830e908-1f14-4a05-b2d2-3d28348d75b5/scratch-2026-12-06-a94f2f/Enemigo_LuisPlaza/Logs/AssetImportWorkerHW0.log
+Host type is not matching any asset type at Path Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uxml.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.Rendering.RenderPipelineResourcesEditorUtils:TryReloadContainedNullFields (UnityEngine.Rendering.IRenderPipelineResources)
+UnityEditor.Rendering.Settings.RenderPipelineGraphicsSettingsManager:UpdateRenderPipelineGlobalSettings (UnityEditor.Rendering.Settings.RenderPipelineGraphicsSettingsManager/RenderPipelineGraphicsSettingsInfo,UnityEngine.Rendering.RenderPipelineGlobalSettings,bool&,UnityEngine.Rendering.IRenderPipelineGraphicsSettings&)
+UnityEditor.Rendering.Settings.RenderPipelineGraphicsSettingsManager:PopulateRenderPipelineGraphicsSettings (UnityEngine.Rendering.RenderPipelineGlobalSettings)
+UnityEditor.Rendering.EditorGraphicsSettings:SetRenderPipelineGlobalSettingsAsset (System.Type,UnityEngine.Rendering.RenderPipelineGlobalSettings)
+UnityEditor.Rendering.EditorGraphicsSettings:SetRenderPipelineGlobalSettingsAsset<UnityEngine.Rendering.Universal.UniversalRenderPipeline> (UnityEngine.Rendering.RenderPipelineGlobalSettings)
+UnityEngine.Rendering.RenderPipelineGlobalSettingsUtils:TryEnsure<UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings, UnityEngine.Rendering.Universal.UniversalRenderPipeline> (UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings&,string,bool,System.Exception&) (at ./Library/PackageCache/com.unity.render-pipelines.core@edeb2f5104db/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs:138)
+UnityEngine.Rendering.RenderPipelineGlobalSettingsUtils:TryEnsure<UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings, UnityEngine.Rendering.Universal.UniversalRenderPipeline> (UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings&,string,bool) (at ./Library/PackageCache/com.unity.render-pipelines.core@edeb2f5104db/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs:90)
+UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings:Ensure (bool) (at ./Library/PackageCache/com.unity.render-pipelines.universal@bb605c4bc710/Runtime/UniversalRenderPipelineGlobalSettings.cs:319)
+UnityEditor.Rendering.Universal.UniversalRenderPipelineGlobalSettingsPostprocessor:OnPostprocessAllAssets (string[],string[],string[],string[],bool) (at ./Library/PackageCache/com.unity.render-pipelines.universal@bb605c4bc710/Editor/AssetPostProcessors/UniversalRenderPipelineGlobalSettingsPostprocessor.cs:14)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+UnityEditor.AssetPostprocessingInternal:InvokeMethod (System.Reflection.MethodInfo,object[])
+UnityEditor.AssetPostprocessingInternal:PostprocessAllAssets (string[],string[],string[],string[],string[],bool)
+
+(Filename: ./Library/PackageCache/com.unity.render-pipelines.core@edeb2f5104db/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs Line: 138)
+
+Host type is not matching any asset type at Path Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/VirtualOffset/TraceVirtualOffset.urtshader.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.Rendering.RenderPipelineResourcesEditorUtils:TryReloadContainedNullFields (UnityEngine.Rendering.IRenderPipelineResources)
+UnityEditor.Rendering.Settings.RenderPipelineGraphicsSettingsManager:UpdateRenderPipelineGlobalSettings (UnityEditor.Rendering.Settings.RenderPipelineGraphicsSettingsManager/RenderPipelineGraphicsSettingsInfo,UnityEngine.Rendering.RenderPipelineGlobalSettings,bool&,UnityEngine.Rendering.IRenderPipelineGraphicsSettings&)
+UnityEditor.Rendering.Settings.RenderPipelineGraphicsSettingsManager:PopulateRenderPipelineGraphicsSettings (UnityEngine.Rendering.RenderPipelineGlobalSettings)
+UnityEditor.Rendering.EditorGraphicsSettings:SetRenderPipelineGlobalSettingsAsset (System.Type,UnityEngine.Rendering.RenderPipelineGlobalSettings)
+UnityEditor.Rendering.EditorGraphicsSettings:SetRenderPipelineGlobalSettingsAsset<UnityEngine.Rendering.Universal.UniversalRenderPipeline> (UnityEngine.Rendering.RenderPipelineGlobalSettings)
+UnityEngine.Rendering.RenderPipelineGlobalSettingsUtils:TryEnsure<UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings, UnityEngine.Rendering.Universal.UniversalRenderPipeline> (UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings&,string,bool,System.Exception&) (at ./Library/PackageCache/com.unity.render-pipelines.core@edeb2f5104db/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs:138)
+UnityEngine.Rendering.RenderPipelineGlobalSettingsUtils:TryEnsure<UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings, UnityEngine.Rendering.Universal.UniversalRenderPipeline> (UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings&,string,bool) (at ./Library/PackageCache/com.unity.render-pipelines.core@edeb2f5104db/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs:90)
+UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings:Ensure (bool) (at ./Library/PackageCache/com.unity.render-pipelines.universal@bb605c4bc710/Runtime/UniversalRenderPipelineGlobalSettings.cs:319)
+UnityEditor.Rendering.Universal.UniversalRenderPipelineGlobalSettingsPostprocessor:OnPostprocessAllAssets (string[],string[],string[],string[],bool) (at ./Library/PackageCache/com.unity.render-pipelines.universal@bb605c4bc710/Editor/AssetPostProcessors/UniversalRenderPipelineGlobalSettingsPostprocessor.cs:14)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+UnityEditor.AssetPostprocessingInternal:InvokeMethod (System.Reflection.MethodInfo,object[])
+UnityEditor.AssetPostprocessingInternal:PostprocessAllAssets (string[],string[],string[],string[],string[],bool)
+
+(Filename: ./Library/PackageCache/com.unity.render-pipelines.core@edeb2f5104db/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs Line: 138)
+
+
+Asset Pipeline Refresh (id=5637719ba5eb65143a7144e0bb1ee70e): Total: 11.360 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=7144 ms
+		Asset DB Callback time: managed=49 ms, native=39 ms
+		Scripting: domain reloads=1, domain reload time=1819 ms, compile time=2222 ms, other=84 ms
+		Project Asset Count: scripts=1025, non-scripts=2054
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 44.389ms
+	ApplyChangesToAssetFolders: 0.812ms
+	Scan: 448.646ms
+	Collect global state as custom dependencies: 30.837ms
+	CategorizeScriptCompilationAssets: 1303.588ms
+	ProcessAssetsWithTransientArtifactChanges: 82.276ms
+	CategorizeAssets: 41.599ms
+	CompileScripts: 2222.073ms
+	ImportOutOfDateAssets: 1233.496ms (1215.251ms without children)
+		ReloadNativeAssets: 0.083ms
+		UnloadImportedAssets: 2.852ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.771ms
+		ImportSchedulerStart: 14.535ms
+	PostProcessAllAssets: 49.367ms
+		MonoPostProcessAllAssets: 49.261ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 26.413ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 3.018ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.919ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.450ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.850ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.692ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.471ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.470ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.293ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.287ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.261ms
+			SyncVS.PostprocessSyncProject 0.183ms
+	UnloadStreamsBegin: 2.691ms
+	PersistCurrentRevisions: 0.102ms
+	GenerateScriptTypeHashes: 1.248ms
+	GenerateScriptTypeSerializationHashes: 2.281ms
+	Untracked: 5863.247ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Scanning for USB devices : 13.082ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Enemigo Inteligente - Luis Plaza
+Unloading 28 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/Escena_EnemigoInteligente.unity'
+	Deserialize:            12.312 ms
+	Integration:            21.997 ms
+	Integration of assets:  0.009 ms
+	Thread Wait Time:       0.019 ms
+	Total Operation Time:   34.338 ms
+Unloading 4648 unused Assets / (8.6 MB). Loaded Objects now: 5660.
+Memory consumption went from 373.1 MB to 364.4 MB.
+Total: 14.078600 ms (FindLiveObjects: 0.716300 ms CreateObjectMapping: 0.451300 ms MarkObjects: 10.340900 ms  DeleteObjects: 2.368400 ms)
+
+[LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
+Worker ready: AssetImportWorkerHW0 0
+Error saving file Library/StateCache/LayerSettings/9e/9ecc5c3c162a7aba29bafa64c8b94b7c.json. Error: System.IO.DirectoryNotFoundException: Could not find a part of the path "C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\StateCache\LayerSettings\9e\9ecc5c3c162a7aba29bafa64c8b94b7c.json"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.IO.FileOptions options) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare,int,System.IO.FileOptions)
+  at System.IO.StreamWriter..ctor (System.String path, System.Boolean append, System.Text.Encoding encoding, System.Int32 bufferSize) [0x00055] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at System.IO.StreamWriter..ctor (System.String path, System.Boolean append, System.Text.Encoding encoding) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.StreamWriter..ctor(string,bool,System.Text.Encoding)
+  at System.IO.File.WriteAllText (System.String path, System.String contents, System.Text.Encoding encoding) [0x00034] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at UnityEditor.StateCache`1[T].SaveJsonState (System.String filePath, T value) [0x00013] in <a00644a855d2414893227ff267354e9d>:0 
+  at UnityEditor.StateCache`1[T].SetState (UnityEngine.Hash128 key, T obj) [0x00046] in <a00644a855d2414893227ff267354e9d>:0 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.StateCache`1<UnityEditor.Tools/LayerSettings>:SetState (UnityEngine.Hash128,UnityEditor.Tools/LayerSettings)
+UnityEditor.Tools:set_lockedLayers (int)
+UnityEditor.Tools:OnEnable ()
+UnityEngine.ScriptableObject:CreateScriptableObjectInstanceFromType (System.Type,bool)
+UnityEngine.ScriptableObject:CreateInstance (System.Type)
+UnityEngine.ScriptableObject:CreateInstance<UnityEditor.Tools> ()
+UnityEditor.Tools:get_get ()
+UnityEditor.Tools:get_viewTool ()
+UnityEditor.Toolbars.ToolButton:UpdateViewToolContent ()
+UnityEditor.Toolbars.ToolButton:UpdateContent ()
+UnityEditor.Toolbars.ToolButton:OnAttachedToPanel (UnityEngine.UIElements.AttachToPanelEvent)
+UnityEngine.UIElements.EventBase`1<UnityEngine.UIElements.AttachToPanelEvent>:InvokeCallback (System.Delegate)
+UnityEngine.UIElements.EventNoArgValue:Invoke (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.EventCallbackInternal)
+UnityEngine.UIElements.EventCallbackRegistry/DynamicCallbackList:Invoke (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.VisualElement,UnityEngine.UIElements.EventCallbackRegistry)
+UnityEngine.UIElements.EventDispatchUtilities:HandleEventAtTargetAndDefaultPhase (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.VisualElement)
+UnityEngine.UIElements.VisualElement:HasChangedPanel (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.VisualElement:SetPanelBatched (UnityEngine.UIElements.BaseVisualElementPanel,System.Collections.Generic.List`1<UnityEngine.UIElements.VisualElement>)
+UnityEngine.UIElements.VisualElement:SetPanel (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.VisualElement/Hierarchy:SetParent (UnityEngine.UIElements.VisualElement)
+UnityEngine.UIElements.VisualElement/Hierarchy:Insert (int,UnityEngine.UIElements.VisualElement)
+UnityEngine.UIElements.VisualElement/Hierarchy:Add (UnityEngine.UIElements.VisualElement)
+UnityEngine.UIElements.VisualElement:Add (UnityEngine.UIElements.VisualElement)
+UnityEditor.Toolbars.BuiltinToolsStrip:RebuildAvailableTools ()
+UnityEditor.Toolbars.BuiltinToolsStrip:OnAttachToPanel (UnityEngine.UIElements.AttachToPanelEvent)
+UnityEngine.UIElements.EventBase`1<UnityEngine.UIElements.AttachToPanelEvent>:InvokeCallback (System.Delegate)
+UnityEngine.UIElements.EventNoArgValue:Invoke (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.EventCallbackInternal)
+UnityEngine.UIElements.EventCallbackRegistry/DynamicCallbackList:Invoke (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.VisualElement,UnityEngine.UIElements.EventCallbackRegistry)
+UnityEngine.UIElements.EventDispatchUtilities:HandleEventAtTargetAndDefaultPhase (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.VisualElement)
+UnityEngine.UIElements.VisualElement:HasChangedPanel (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.VisualElement:SetPanelBatched (UnityEngine.UIElements.BaseVisualElementPanel,System.Collections.Generic.List`1<UnityEngine.UIElements.VisualElement>)
+UnityEngine.UIElements.VisualElement:SetPanel (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.VisualElement/Hierarchy:SetParent (UnityEngine.UIElements.VisualElement)
+UnityEngine.UIElements.VisualElement/Hierarchy:Insert (int,UnityEngine.UIElements.VisualElement)
+UnityEngine.UIElements.VisualElement/Hierarchy:Add (UnityEngine.UIElements.VisualElement)
+UnityEngine.UIElements.VisualElement:Add (UnityEngine.UIElements.VisualElement)
+UnityEditor.EditorWindow:InitializeOverlayCanvas ()
+UnityEditor.EditorWindow:get_rootVisualElement ()
+UnityEditor.UIElements.DefaultEditorWindowBackend:SendInitializeIfNecessary (bool)
+UnityEditor.UIElements.DefaultEditorWindowBackend:RegisterWindow (bool)
+UnityEditor.UIElements.DefaultEditorWindowBackend:OnCreate (UnityEditor.IWindowModel)
+UnityEditor.GUIView:set_windowBackend (UnityEditor.IWindowBackend)
+UnityEditor.GUIView:OnEnable ()
+UnityEditor.HostView:OnEnable ()
+UnityEditor.DockArea:OnEnable ()
+UnityEditorInternal.InternalEditorUtility:LoadSerializedFileAndForget (string)
+UnityEditor.WindowLayout:LoadWindowLayout_Internal (string,UnityEditor.WindowLayout/LoadWindowLayoutFlags)
+UnityEditor.WindowLayout:LoadLastUsedLayoutForCurrentMode (bool,bool)
+UnityEditor.WindowLayout:LoadCurrentModeLayout (bool,bool)
+UnityEditor.WindowLayout:LoadCurrentModeLayout (bool)
+UnityEditor.WindowLayout:LoadDefaultWindowPreferences ()
+
+Failed loading overlay "Unity Version Control"!
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.TypeInitializationException: The type initializer for 'Assets.Plugins.PlasticSCM.Editor.Toolbar.UVCSToolbarBoostrap' threw an exception. ---> System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar' threw an exception. ---> System.IO.DirectoryNotFoundException: Could not find a part of the path "C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Lib\Editor\localization\plastic-gui.en.txt"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean isAsync, System.Boolean anonymous) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess)
+  at Codice.Utils.LocalizationTranslator`1+FromTxt[T].GetTranslationsFromFile (System.String file, System.Boolean bLogExceptions) [0x0001e] in <fb1d2a5292364582990246a47acfa372>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFileOnDir (System.String localizationDirPath, System.String fileName, System.String culture) [0x00083] in <fb1d2a5292364582990246a47acfa372>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFile (System.String fileName, System.String culture) [0x00006] in <fb1d2a5292364582990246a47acfa372>:0 
+  at PlasticGui.PlasticLocalization.GetTranslator (System.String fileName, System.String culture) [0x0000e] in <fb1d2a5292364582990246a47acfa372>:0 
+  at PlasticGui.PlasticLocalization.GetString (PlasticGui.PlasticLocalization+Name name) [0x00001] in <fb1d2a5292364582990246a47acfa372>:0 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbarButtonData.BuildDefault () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\UVCSToolbarButtonData.cs:17 
+  at Unity.PlasticSCM.Editor.Toolbar.ToolbarController..ctor (Unity.PlasticSCM.Editor.UVCSPlugin uvcsPlugin) [0x00060] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\ToolbarController.cs:445 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\UVCSToolbar.cs:12 
+   --- End of inner exception stack trace ---
+  at Assets.Plugins.PlasticSCM.Editor.Toolbar.UVCSToolbarBoostrap..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UnityInternals\UVCSToolbarBoostrap.cs:15 
+   --- End of inner exception stack trace ---
+  at (wrapper managed-to-native) System.Object.__icall_wrapper_mono_gc_wbarrier_generic_nostore_internal(intptr)
+  at (wrapper write-barrier) System.Object.wbarrier_conc(intptr)
+  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+   --- End of inner exception stack trace ---
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x00083] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at System.Reflection.MethodBase.Invoke (System.Object obj, System.Object[] parameters) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at UnityEditor.Overlays.MainToolbarOverlay.CreateHorizontalToolbarContent () [0x00016] in <a00644a855d2414893227ff267354e9d>:0 
+  at UnityEditor.Overlays.Overlay.CreateContent (UnityEditor.Overlays.Layout requestedLayout) [0x0002d] in <a00644a855d2414893227ff267354e9d>:0 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.Overlays.Overlay:CreateContent (UnityEditor.Overlays.Layout)
+UnityEditor.Overlays.Overlay:RebuildContent (bool)
+UnityEditor.Overlays.Overlay:UpdateDisplayState ()
+UnityEditor.Overlays.Overlay:set_displayed (bool)
+UnityEditor.Overlays.OverlayCanvas:RestoreOverlay (UnityEditor.Overlays.Overlay,UnityEditor.Overlays.SaveData)
+UnityEditor.Overlays.OverlayCanvas:RestoreOverlays ()
+UnityEditor.Overlays.OverlayCanvas:Initialize (UnityEditor.EditorWindow,UnityEditor.Overlays.OverlayCanvasMode,System.Func`2<string, bool>)
+UnityEditor.EditorWindow:InitializeOverlayCanvas ()
+UnityEditor.EditorWindow:get_rootVisualElement ()
+UnityEditor.UIElements.DefaultEditorWindowBackend:SendInitializeIfNecessary (bool)
+UnityEditor.UIElements.DefaultEditorWindowBackend:RegisterWindow (bool)
+UnityEditor.UIElements.DefaultEditorWindowBackend:OnCreate (UnityEditor.IWindowModel)
+UnityEditor.GUIView:set_windowBackend (UnityEditor.IWindowBackend)
+UnityEditor.GUIView:OnEnable ()
+UnityEditor.HostView:OnEnable ()
+UnityEditor.Toolbar:OnEnable ()
+UnityEditorInternal.InternalEditorUtility:LoadSerializedFileAndForget (string)
+UnityEditor.WindowLayout:LoadWindowLayout_Internal (string,UnityEditor.WindowLayout/LoadWindowLayoutFlags)
+UnityEditor.WindowLayout:LoadLastUsedLayoutForCurrentMode (bool,bool)
+UnityEditor.WindowLayout:LoadCurrentModeLayout (bool,bool)
+UnityEditor.WindowLayout:LoadCurrentModeLayout (bool)
+UnityEditor.WindowLayout:LoadDefaultWindowPreferences ()
+
+Failed loading overlay "Unity Version Control"!
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.TypeInitializationException: The type initializer for 'Assets.Plugins.PlasticSCM.Editor.Toolbar.UVCSToolbarBoostrap' threw an exception. ---> System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar' threw an exception. ---> System.IO.DirectoryNotFoundException: Could not find a part of the path "C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Lib\Editor\localization\plastic-gui.en.txt"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean isAsync, System.Boolean anonymous) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess)
+  at Codice.Utils.LocalizationTranslator`1+FromTxt[T].GetTranslationsFromFile (System.String file, System.Boolean bLogExceptions) [0x0001e] in <fb1d2a5292364582990246a47acfa372>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFileOnDir (System.String localizationDirPath, System.String fileName, System.String culture) [0x00083] in <fb1d2a5292364582990246a47acfa372>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFile (System.String fileName, System.String culture) [0x00006] in <fb1d2a5292364582990246a47acfa372>:0 
+  at PlasticGui.PlasticLocalization.GetTranslator (System.String fileName, System.String culture) [0x0000e] in <fb1d2a5292364582990246a47acfa372>:0 
+  at PlasticGui.PlasticLocalization.GetString (PlasticGui.PlasticLocalization+Name name) [0x00001] in <fb1d2a5292364582990246a47acfa372>:0 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbarButtonData.BuildDefault () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\UVCSToolbarButtonData.cs:17 
+  at Unity.PlasticSCM.Editor.Toolbar.ToolbarController..ctor (Unity.PlasticSCM.Editor.UVCSPlugin uvcsPlugin) [0x00060] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\ToolbarController.cs:445 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\UVCSToolbar.cs:12 
+   --- End of inner exception stack trace ---
+  at Assets.Plugins.PlasticSCM.Editor.Toolbar.UVCSToolbarBoostrap..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UnityInternals\UVCSToolbarBoostrap.cs:15 
+   --- End of inner exception stack trace ---
+  at (wrapper managed-to-native) System.Object.__icall_wrapper_mono_gc_wbarrier_generic_nostore_internal(intptr)
+  at (wrapper write-barrier) System.Object.wbarrier_conc(intptr)
+  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+   --- End of inner exception stack trace ---
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x00083] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at System.Reflection.MethodBase.Invoke (System.Object obj, System.Object[] parameters) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at UnityEditor.Overlays.MainToolbarOverlay.CreateHorizontalToolbarContent () [0x00016] in <a00644a855d2414893227ff267354e9d>:0 
+  at UnityEditor.Overlays.Overlay.CreateContent (UnityEditor.Overlays.Layout requestedLayout) [0x0002d] in <a00644a855d2414893227ff267354e9d>:0 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.Overlays.Overlay:CreateContent (UnityEditor.Overlays.Layout)
+UnityEditor.Overlays.Overlay:RebuildContent (bool)
+UnityEditor.Overlays.Overlay:UpdateDisplayState ()
+UnityEditor.Overlays.Overlay:set_displayed (bool)
+UnityEditor.Overlays.OverlayCanvas:RestoreOverlay (UnityEditor.Overlays.Overlay,UnityEditor.Overlays.SaveData)
+UnityEditor.Overlays.OverlayCanvas:RestoreOverlays ()
+UnityEditor.Overlays.OverlayCanvas:ApplySaveData (UnityEditor.Overlays.SaveData[],UnityEditor.Overlays.DynamicPanelContainerData[])
+UnityEditor.MainToolbarWindow:OnEnable ()
+UnityEditorInternal.InternalEditorUtility:LoadSerializedFileAndForget (string)
+UnityEditor.WindowLayout:LoadWindowLayout_Internal (string,UnityEditor.WindowLayout/LoadWindowLayoutFlags)
+UnityEditor.WindowLayout:LoadLastUsedLayoutForCurrentMode (bool,bool)
+UnityEditor.WindowLayout:LoadCurrentModeLayout (bool,bool)
+UnityEditor.WindowLayout:LoadCurrentModeLayout (bool)
+UnityEditor.WindowLayout:LoadDefaultWindowPreferences ()
+
+Failed loading overlay "Unity Version Control"!
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.TypeInitializationException: The type initializer for 'Assets.Plugins.PlasticSCM.Editor.Toolbar.UVCSToolbarBoostrap' threw an exception. ---> System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar' threw an exception. ---> System.IO.DirectoryNotFoundException: Could not find a part of the path "C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Lib\Editor\localization\plastic-gui.en.txt"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean isAsync, System.Boolean anonymous) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess)
+  at Codice.Utils.LocalizationTranslator`1+FromTxt[T].GetTranslationsFromFile (System.String file, System.Boolean bLogExceptions) [0x0001e] in <fb1d2a5292364582990246a47acfa372>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFileOnDir (System.String localizationDirPath, System.String fileName, System.String culture) [0x00083] in <fb1d2a5292364582990246a47acfa372>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFile (System.String fileName, System.String culture) [0x00006] in <fb1d2a5292364582990246a47acfa372>:0 
+  at PlasticGui.PlasticLocalization.GetTranslator (System.String fileName, System.String culture) [0x0000e] in <fb1d2a5292364582990246a47acfa372>:0 
+  at PlasticGui.PlasticLocalization.GetString (PlasticGui.PlasticLocalization+Name name) [0x00001] in <fb1d2a5292364582990246a47acfa372>:0 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbarButtonData.BuildDefault () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\UVCSToolbarButtonData.cs:17 
+  at Unity.PlasticSCM.Editor.Toolbar.ToolbarController..ctor (Unity.PlasticSCM.Editor.UVCSPlugin uvcsPlugin) [0x00060] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\ToolbarController.cs:445 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\UVCSToolbar.cs:12 
+   --- End of inner exception stack trace ---
+  at Assets.Plugins.PlasticSCM.Editor.Toolbar.UVCSToolbarBoostrap..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UnityInternals\UVCSToolbarBoostrap.cs:15 
+   --- End of inner exception stack trace ---
+  at (wrapper managed-to-native) System.Object.__icall_wrapper_mono_gc_wbarrier_generic_nostore_internal(intptr)
+  at (wrapper write-barrier) System.Object.wbarrier_conc(intptr)
+  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+   --- End of inner exception stack trace ---
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x00083] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at System.Reflection.MethodBase.Invoke (System.Object obj, System.Object[] parameters) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at UnityEditor.Overlays.MainToolbarOverlay.CreateHorizontalToolbarContent () [0x00016] in <a00644a855d2414893227ff267354e9d>:0 
+  at UnityEditor.Overlays.Overlay.CreateContent (UnityEditor.Overlays.Layout requestedLayout) [0x0002d] in <a00644a855d2414893227ff267354e9d>:0 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.Overlays.Overlay:CreateContent (UnityEditor.Overlays.Layout)
+UnityEditor.Overlays.Overlay:RebuildContent (bool)
+UnityEditor.Overlays.Overlay:UpdateDisplayState ()
+UnityEditor.Overlays.Overlay:set_displayed (bool)
+UnityEditor.Overlays.OverlayCanvas:RestoreOverlay (UnityEditor.Overlays.Overlay,UnityEditor.Overlays.SaveData)
+UnityEditor.Overlays.OverlayCanvas:RestoreOverlays ()
+UnityEditor.Overlays.OverlayCanvas:Rebuild ()
+UnityEditor.EditorWindow:OnBackingScaleFactorChangedInternal ()
+UnityEditor.HostView:OnBackingScaleFactorChanged ()
+UnityEditor.GUIView:Internal_SetPosition (UnityEngine.Rect)
+UnityEditor.GUIView:SetWindow (UnityEditor.ContainerWindow)
+UnityEditor.HostView:SetWindow (UnityEditor.ContainerWindow)
+UnityEditor.View:SetWindowRecurse (UnityEditor.ContainerWindow)
+UnityEditor.View:SetWindowRecurse (UnityEditor.ContainerWindow)
+UnityEditor.ContainerWindow:Show (UnityEditor.ShowMode,bool,bool,bool)
+UnityEditor.WindowLayout:LoadWindowLayout_Internal (string,UnityEditor.WindowLayout/LoadWindowLayoutFlags)
+UnityEditor.WindowLayout:LoadLastUsedLayoutForCurrentMode (bool,bool)
+UnityEditor.WindowLayout:LoadCurrentModeLayout (bool,bool)
+UnityEditor.WindowLayout:LoadCurrentModeLayout (bool)
+UnityEditor.WindowLayout:LoadDefaultWindowPreferences ()
+
+[LAYOUT] About to save layout C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/NULL/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+[MODES] ModeService[default].InitializeCurrentMode
+[MODES] ModeService[default].RaiseModeChanged(default, default)
+<RI> Initializing input.
+Using Windows.Gaming.Input
+[Project] Loading completed in 28.628 seconds
+	Project init time: 				26.327 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.213 seconds
+		Asset Database init time: 		0.642 seconds
+		Global illumination init time: 	0.026 seconds
+		Assemblies load time: 			10.344 seconds
+		Unity extensions init time: 	0.026 seconds
+		Asset Database refresh time: 	11.361 seconds
+	Scene opening time: 			1.846 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1796922590068,"processId":5712,"projectLoad":28.628397200000002,"projectInit":26.3266597,"templateInit":0.0,"packageManagerInit":0.2127972,"assetDatabaseInit":0.6420178,"globalIlluminationInit":0.0259191,"assembliesLoad":10.3441143,"unityExtensionsInit":0.0255783,"assetDatabaseRefresh":11.3605251,"sceneOpening":1.846421}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1796922590068,"processId":5712,"editorVersion":"6000.6.10f1 (40e81493c67d)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
+Asset Pipeline Refresh (id=07e48d4b5b34b8347a8a2cf90c3a1bf7): Total: 0.112 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Host type is not matching any asset type at Path Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uxml.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.Rendering.RenderPipelineResourcesEditorUtils:TryReloadContainedNullFields (UnityEngine.Rendering.IRenderPipelineResources)
+UnityEditor.Rendering.Settings.RenderPipelineGraphicsSettingsManager:UpdateRenderPipelineGlobalSettings (UnityEditor.Rendering.Settings.RenderPipelineGraphicsSettingsManager/RenderPipelineGraphicsSettingsInfo,UnityEngine.Rendering.RenderPipelineGlobalSettings,bool&,UnityEngine.Rendering.IRenderPipelineGraphicsSettings&)
+UnityEditor.Rendering.Settings.RenderPipelineGraphicsSettingsManager:PopulateRenderPipelineGraphicsSettings (UnityEngine.Rendering.RenderPipelineGlobalSettings)
+UnityEditor.Rendering.EditorGraphicsSettings:SetRenderPipelineGlobalSettingsAsset (System.Type,UnityEngine.Rendering.RenderPipelineGlobalSettings)
+UnityEditor.Rendering.EditorGraphicsSettings:SetRenderPipelineGlobalSettingsAsset<UnityEngine.Rendering.Universal.UniversalRenderPipeline> (UnityEngine.Rendering.RenderPipelineGlobalSettings)
+UnityEngine.Rendering.RenderPipelineGlobalSettingsUtils:TryEnsure<UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings, UnityEngine.Rendering.Universal.UniversalRenderPipeline> (UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings&,string,bool,System.Exception&) (at ./Library/PackageCache/com.unity.render-pipelines.core@edeb2f5104db/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs:138)
+UnityEngine.Rendering.RenderPipelineGlobalSettingsUtils:TryEnsure<UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings, UnityEngine.Rendering.Universal.UniversalRenderPipeline> (UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings&,string,bool) (at ./Library/PackageCache/com.unity.render-pipelines.core@edeb2f5104db/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs:90)
+UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings:Ensure (bool) (at ./Library/PackageCache/com.unity.render-pipelines.universal@bb605c4bc710/Runtime/UniversalRenderPipelineGlobalSettings.cs:319)
+UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:EnsureGlobalSettings () (at ./Library/PackageCache/com.unity.render-pipelines.universal@bb605c4bc710/Runtime/Data/UniversalRenderPipelineAsset.cs:780)
+UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline ()
+UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline (UnityEngine.Rendering.RenderPipelineAsset)
+UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal (UnityEngine.Rendering.RenderPipelineAsset,intptr,object,Unity.Collections.LowLevel.Unsafe.AtomicSafetyHandle)
+UnityEditor.Handles:Internal_DrawCameraWithGrid (UnityEngine.Camera,UnityEditor.DrawCameraMode,UnityEditor.DrawGridParameters&,bool,bool)
+UnityEditor.Handles:DrawCameraImpl (UnityEngine.Rect,UnityEngine.Camera,UnityEditor.DrawCameraMode,bool,UnityEditor.DrawGridParameters,bool,bool,bool,UnityEngine.GameObject[])
+UnityEditor.Handles:DrawCameraStep1 (UnityEngine.Rect,UnityEngine.Camera,UnityEditor.DrawCameraMode,UnityEditor.DrawGridParameters,bool,bool)
+UnityEditor.SceneView:DoDrawCamera (UnityEngine.Rect,UnityEngine.Rect,bool&)
+UnityEditor.SceneView:DoOnGUI ()
+UnityEditor.SceneView:OnSceneGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Texture,UnityEngine.UIElements.UIR.ShaderInfoAllocator,System.Nullable`1<UnityEngine.Rect>,UnityEngine.Rect,single,bool,UnityEngine.UIElements.TextureSlotCount,bool,System.Exception&,UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIR.RenderTreeManager:RenderSingleTree (UnityEngine.UIElements.UIR.RenderTree,UnityEngine.RenderTexture,UnityEngine.RectInt,UnityEngine.Rect,single)
+UnityEngine.UIElements.UIR.RenderTreeManager:RenderRootTree ()
+UnityEngine.UIElements.UIRRepaintUpdater:Render ()
+UnityEngine.UIElements.BaseVisualElementPanel:Render ()
+UnityEngine.UIElements.Panel:Render ()
+UnityEditor.UIElements.EditorEventDispatchUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.Event)
+UnityEditor.UIElements.DefaultWindowBackend:ProcessEvent (UnityEngine.Event)
+UnityEditor.GUIView:ProcessEvent (UnityEngine.EntityId,intptr,bool&)
+
+(Filename: ./Library/PackageCache/com.unity.render-pipelines.core@edeb2f5104db/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs Line: 138)
+
+Host type is not matching any asset type at Path Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/VirtualOffset/TraceVirtualOffset.urtshader.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.Rendering.RenderPipelineResourcesEditorUtils:TryReloadContainedNullFields (UnityEngine.Rendering.IRenderPipelineResources)
+UnityEditor.Rendering.Settings.RenderPipelineGraphicsSettingsManager:UpdateRenderPipelineGlobalSettings (UnityEditor.Rendering.Settings.RenderPipelineGraphicsSettingsManager/RenderPipelineGraphicsSettingsInfo,UnityEngine.Rendering.RenderPipelineGlobalSettings,bool&,UnityEngine.Rendering.IRenderPipelineGraphicsSettings&)
+UnityEditor.Rendering.Settings.RenderPipelineGraphicsSettingsManager:PopulateRenderPipelineGraphicsSettings (UnityEngine.Rendering.RenderPipelineGlobalSettings)
+UnityEditor.Rendering.EditorGraphicsSettings:SetRenderPipelineGlobalSettingsAsset (System.Type,UnityEngine.Rendering.RenderPipelineGlobalSettings)
+UnityEditor.Rendering.EditorGraphicsSettings:SetRenderPipelineGlobalSettingsAsset<UnityEngine.Rendering.Universal.UniversalRenderPipeline> (UnityEngine.Rendering.RenderPipelineGlobalSettings)
+UnityEngine.Rendering.RenderPipelineGlobalSettingsUtils:TryEnsure<UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings, UnityEngine.Rendering.Universal.UniversalRenderPipeline> (UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings&,string,bool,System.Exception&) (at ./Library/PackageCache/com.unity.render-pipelines.core@edeb2f5104db/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs:138)
+UnityEngine.Rendering.RenderPipelineGlobalSettingsUtils:TryEnsure<UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings, UnityEngine.Rendering.Universal.UniversalRenderPipeline> (UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings&,string,bool) (at ./Library/PackageCache/com.unity.render-pipelines.core@edeb2f5104db/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs:90)
+UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings:Ensure (bool) (at ./Library/PackageCache/com.unity.render-pipelines.universal@bb605c4bc710/Runtime/UniversalRenderPipelineGlobalSettings.cs:319)
+UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:EnsureGlobalSettings () (at ./Library/PackageCache/com.unity.render-pipelines.universal@bb605c4bc710/Runtime/Data/UniversalRenderPipelineAsset.cs:780)
+UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline ()
+UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline (UnityEngine.Rendering.RenderPipelineAsset)
+UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal (UnityEngine.Rendering.RenderPipelineAsset,intptr,object,Unity.Collections.LowLevel.Unsafe.AtomicSafetyHandle)
+UnityEditor.Handles:Internal_DrawCameraWithGrid (UnityEngine.Camera,UnityEditor.DrawCameraMode,UnityEditor.DrawGridParameters&,bool,bool)
+UnityEditor.Handles:DrawCameraImpl (UnityEngine.Rect,UnityEngine.Camera,UnityEditor.DrawCameraMode,bool,UnityEditor.DrawGridParameters,bool,bool,bool,UnityEngine.GameObject[])
+UnityEditor.Handles:DrawCameraStep1 (UnityEngine.Rect,UnityEngine.Camera,UnityEditor.DrawCameraMode,UnityEditor.DrawGridParameters,bool,bool)
+UnityEditor.SceneView:DoDrawCamera (UnityEngine.Rect,UnityEngine.Rect,bool&)
+UnityEditor.SceneView:DoOnGUI ()
+UnityEditor.SceneView:OnSceneGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Texture,UnityEngine.UIElements.UIR.ShaderInfoAllocator,System.Nullable`1<UnityEngine.Rect>,UnityEngine.Rect,single,bool,UnityEngine.UIElements.TextureSlotCount,bool,System.Exception&,UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIR.RenderTreeManager:RenderSingleTree (UnityEngine.UIElements.UIR.RenderTree,UnityEngine.RenderTexture,UnityEngine.RectInt,UnityEngine.Rect,single)
+UnityEngine.UIElements.UIR.RenderTreeManager:RenderRootTree ()
+UnityEngine.UIElements.UIRRepaintUpdater:Render ()
+UnityEngine.UIElements.BaseVisualElementPanel:Render ()
+UnityEngine.UIElements.Panel:Render ()
+UnityEditor.UIElements.EditorEventDispatchUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.Event)
+UnityEditor.UIElements.DefaultWindowBackend:ProcessEvent (UnityEngine.Event)
+UnityEditor.GUIView:ProcessEvent (UnityEngine.EntityId,intptr,bool&)
+
+(Filename: ./Library/PackageCache/com.unity.render-pipelines.core@edeb2f5104db/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs Line: 138)
+
+Start Indexing on Editor startup
+Cannot open lmdb database Library/Search/98957a664bd18c47a3e41b2a0189ef53.SearchIndexArtifactImporter.327682.b.index because another process has a lock on it. Will retry.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.Search.LMDBIndexStorage:Create (intptr,string,ulong)
+UnityEditor.Search.LMDBIndexStorage:.ctor (string,ulong)
+UnityEditor.Search.SearchDatabase:CreateIndexer (UnityEditor.Search.SearchDatabase/Settings,string)
+UnityEditor.Search.SearchDatabase:ReloadWithoutIndexing (UnityEditor.Search.SearchDatabase/Settings)
+UnityEditor.Search.SearchDatabase:Reload (UnityEditor.Search.SearchDatabase/Settings)
+UnityEditor.Search.SearchDatabase:Reload (string)
+UnityEditor.Search.SearchDatabase:Create (string)
+UnityEditor.Search.SearchDatabase:AddDefaultIndexDatabaseIfNeeded (System.Collections.Generic.List`1<UnityEditor.Search.SearchDatabase>,string)
+UnityEditor.Search.SearchDatabase/<EnumerateAll>d__78:MoveNext ()
+System.Linq.Enumerable:TryGetFirst<UnityEditor.Search.SearchDatabase> (System.Collections.Generic.IEnumerable`1<UnityEditor.Search.SearchDatabase>,bool&)
+System.Linq.Enumerable:First<UnityEditor.Search.SearchDatabase> (System.Collections.Generic.IEnumerable`1<UnityEditor.Search.SearchDatabase>)
+UnityEditor.Search.SearchDatabase:GetDefaultSearchDatabase ()
+UnityEditor.Search.SearchInit:IndexationOnStartup ()
+UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
+
+[C:\build\output\unity\unity\Modules\AssetDatabase\Editor\V2\LMDBHelpers.cpp line 582]
+
+Cannot open lmdb database Library/Search/98957a664bd18c47a3e41b2a0189ef53.SearchIndexArtifactImporter.327682.b.index because another process has a lock on it. Will retry.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.Search.LMDBIndexStorage:Create (intptr,string,ulong)
+UnityEditor.Search.LMDBIndexStorage:.ctor (string,ulong)
+UnityEditor.Search.SearchDatabase:CreateIndexer (UnityEditor.Search.SearchDatabase/Settings,string)
+UnityEditor.Search.SearchDatabase:ReloadWithoutIndexing (UnityEditor.Search.SearchDatabase/Settings)
+UnityEditor.Search.SearchDatabase:Reload (UnityEditor.Search.SearchDatabase/Settings)
+UnityEditor.Search.SearchDatabase:Reload (string)
+UnityEditor.Search.SearchDatabase:Create (string)
+UnityEditor.Search.SearchDatabase:AddDefaultIndexDatabaseIfNeeded (System.Collections.Generic.List`1<UnityEditor.Search.SearchDatabase>,string)
+UnityEditor.Search.SearchDatabase/<EnumerateAll>d__78:MoveNext ()
+System.Linq.Enumerable:TryGetFirst<UnityEditor.Search.SearchDatabase> (System.Collections.Generic.IEnumerable`1<UnityEditor.Search.SearchDatabase>,bool&)
+System.Linq.Enumerable:First<UnityEditor.Search.SearchDatabase> (System.Collections.Generic.IEnumerable`1<UnityEditor.Search.SearchDatabase>)
+UnityEditor.Search.SearchDatabase:GetDefaultSearchDatabase ()
+UnityEditor.Search.SearchInit:IndexationOnStartup ()
+UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
+
+[C:\build\output\unity\unity\Modules\AssetDatabase\Editor\V2\LMDBHelpers.cpp line 582]
+
+Cannot open lmdb database Library/Search/98957a664bd18c47a3e41b2a0189ef53.SearchIndexArtifactImporter.327682.b.index because another process has a lock on it. Will retry.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.Search.LMDBIndexStorage:Create (intptr,string,ulong)
+UnityEditor.Search.LMDBIndexStorage:.ctor (string,ulong)
+UnityEditor.Search.SearchDatabase:CreateIndexer (UnityEditor.Search.SearchDatabase/Settings,string)
+UnityEditor.Search.SearchDatabase:ReloadWithoutIndexing (UnityEditor.Search.SearchDatabase/Settings)
+UnityEditor.Search.SearchDatabase:Reload (UnityEditor.Search.SearchDatabase/Settings)
+UnityEditor.Search.SearchDatabase:Reload (string)
+UnityEditor.Search.SearchDatabase:Create (string)
+UnityEditor.Search.SearchDatabase:AddDefaultIndexDatabaseIfNeeded (System.Collections.Generic.List`1<UnityEditor.Search.SearchDatabase>,string)
+UnityEditor.Search.SearchDatabase/<EnumerateAll>d__78:MoveNext ()
+System.Linq.Enumerable:TryGetFirst<UnityEditor.Search.SearchDatabase> (System.Collections.Generic.IEnumerable`1<UnityEditor.Search.SearchDatabase>,bool&)
+System.Linq.Enumerable:First<UnityEditor.Search.SearchDatabase> (System.Collections.Generic.IEnumerable`1<UnityEditor.Search.SearchDatabase>)
+UnityEditor.Search.SearchDatabase:GetDefaultSearchDatabase ()
+UnityEditor.Search.SearchInit:IndexationOnStartup ()
+UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
+
+[C:\build\output\unity\unity\Modules\AssetDatabase\Editor\V2\LMDBHelpers.cpp line 582]
+
+Cannot open lmdb database Library/Search/98957a664bd18c47a3e41b2a0189ef53.SearchIndexArtifactImporter.327682.b.index because another process has a lock on it. Will retry.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.Search.LMDBIndexStorage:Create (intptr,string,ulong)
+UnityEditor.Search.LMDBIndexStorage:.ctor (string,ulong)
+UnityEditor.Search.SearchDatabase:CreateIndexer (UnityEditor.Search.SearchDatabase/Settings,string)
+UnityEditor.Search.SearchDatabase:ReloadWithoutIndexing (UnityEditor.Search.SearchDatabase/Settings)
+UnityEditor.Search.SearchDatabase:Reload (UnityEditor.Search.SearchDatabase/Settings)
+UnityEditor.Search.SearchDatabase:Reload (string)
+UnityEditor.Search.SearchDatabase:Create (string)
+UnityEditor.Search.SearchDatabase:AddDefaultIndexDatabaseIfNeeded (System.Collections.Generic.List`1<UnityEditor.Search.SearchDatabase>,string)
+UnityEditor.Search.SearchDatabase/<EnumerateAll>d__78:MoveNext ()
+System.Linq.Enumerable:TryGetFirst<UnityEditor.Search.SearchDatabase> (System.Collections.Generic.IEnumerable`1<UnityEditor.Search.SearchDatabase>,bool&)
+System.Linq.Enumerable:First<UnityEditor.Search.SearchDatabase> (System.Collections.Generic.IEnumerable`1<UnityEditor.Search.SearchDatabase>)
+UnityEditor.Search.SearchDatabase:GetDefaultSearchDatabase ()
+UnityEditor.Search.SearchInit:IndexationOnStartup ()
+UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
+
+[C:\build\output\unity\unity\Modules\AssetDatabase\Editor\V2\LMDBHelpers.cpp line 582]
+
+Cannot open lmdb database Library/Search/98957a664bd18c47a3e41b2a0189ef53.SearchIndexArtifactImporter.327682.b.index because another process has a lock on it. Will retry.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.Search.LMDBIndexStorage:Create (intptr,string,ulong)
+UnityEditor.Search.LMDBIndexStorage:.ctor (string,ulong)
+UnityEditor.Search.SearchDatabase:CreateIndexer (UnityEditor.Search.SearchDatabase/Settings,string)
+UnityEditor.Search.SearchDatabase:ReloadWithoutIndexing (UnityEditor.Search.SearchDatabase/Settings)
+UnityEditor.Search.SearchDatabase:Reload (UnityEditor.Search.SearchDatabase/Settings)
+UnityEditor.Search.SearchDatabase:Reload (string)
+UnityEditor.Search.SearchDatabase:Create (string)
+UnityEditor.Search.SearchDatabase:AddDefaultIndexDatabaseIfNeeded (System.Collections.Generic.List`1<UnityEditor.Search.SearchDatabase>,string)
+UnityEditor.Search.SearchDatabase/<EnumerateAll>d__78:MoveNext ()
+System.Linq.Enumerable:TryGetFirst<UnityEditor.Search.SearchDatabase> (System.Collections.Generic.IEnumerable`1<UnityEditor.Search.SearchDatabase>,bool&)
+System.Linq.Enumerable:First<UnityEditor.Search.SearchDatabase> (System.Collections.Generic.IEnumerable`1<UnityEditor.Search.SearchDatabase>)
+UnityEditor.Search.SearchDatabase:GetDefaultSearchDatabase ()
+UnityEditor.Search.SearchInit:IndexationOnStartup ()
+UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
+
+[C:\build\output\unity\unity\Modules\AssetDatabase\Editor\V2\LMDBHelpers.cpp line 582]
+
+Cannot open lmdb database Library/Search/98957a664bd18c47a3e41b2a0189ef53.SearchIndexArtifactImporter.327682.b.index because another process has a lock on it. Will retry.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.Search.LMDBIndexStorage:Create (intptr,string,ulong)
+UnityEditor.Search.LMDBIndexStorage:.ctor (string,ulong)
+UnityEditor.Search.SearchDatabase:CreateIndexer (UnityEditor.Search.SearchDatabase/Settings,string)
+UnityEditor.Search.SearchDatabase:ReloadWithoutIndexing (UnityEditor.Search.SearchDatabase/Settings)
+UnityEditor.Search.SearchDatabase:Reload (UnityEditor.Search.SearchDatabase/Settings)
+UnityEditor.Search.SearchDatabase:Reload (string)
+UnityEditor.Search.SearchDatabase:Create (string)
+UnityEditor.Search.SearchDatabase:AddDefaultIndexDatabaseIfNeeded (System.Collections.Generic.List`1<UnityEditor.Search.SearchDatabase>,string)
+UnityEditor.Search.SearchDatabase/<EnumerateAll>d__78:MoveNext ()
+System.Linq.Enumerable:TryGetFirst<UnityEditor.Search.SearchDatabase> (System.Collections.Generic.IEnumerable`1<UnityEditor.Search.SearchDatabase>,bool&)
+System.Linq.Enumerable:First<UnityEditor.Search.SearchDatabase> (System.Collections.Generic.IEnumerable`1<UnityEditor.Search.SearchDatabase>)
+UnityEditor.Search.SearchDatabase:GetDefaultSearchDatabase ()
+UnityEditor.Search.SearchInit:IndexationOnStartup ()
+UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
+
+[C:\build\output\unity\unity\Modules\AssetDatabase\Editor\V2\LMDBHelpers.cpp line 582]
+
+mdb_env_open failed on 'Library/Search/98957a664bd18c47a3e41b2a0189ef53.SearchIndexArtifactImporter.327682.b.index' with error: 3 'El sistema no puede encontrar la ruta especificada.
+'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.Search.LMDBIndexStorage:Create (intptr,string,ulong)
+UnityEditor.Search.LMDBIndexStorage:.ctor (string,ulong)
+UnityEditor.Search.SearchDatabase:CreateIndexer (UnityEditor.Search.SearchDatabase/Settings,string)
+UnityEditor.Search.SearchDatabase:ReloadWithoutIndexing (UnityEditor.Search.SearchDatabase/Settings)
+UnityEditor.Search.SearchDatabase:Reload (UnityEditor.Search.SearchDatabase/Settings)
+UnityEditor.Search.SearchDatabase:Reload (string)
+UnityEditor.Search.SearchDatabase:Create (string)
+UnityEditor.Search.SearchDatabase:AddDefaultIndexDatabaseIfNeeded (System.Collections.Generic.List`1<UnityEditor.Search.SearchDatabase>,string)
+UnityEditor.Search.SearchDatabase/<EnumerateAll>d__78:MoveNext ()
+System.Linq.Enumerable:TryGetFirst<UnityEditor.Search.SearchDatabase> (System.Collections.Generic.IEnumerable`1<UnityEditor.Search.SearchDatabase>,bool&)
+System.Linq.Enumerable:First<UnityEditor.Search.SearchDatabase> (System.Collections.Generic.IEnumerable`1<UnityEditor.Search.SearchDatabase>)
+UnityEditor.Search.SearchDatabase:GetDefaultSearchDatabase ()
+UnityEditor.Search.SearchInit:IndexationOnStartup ()
+UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
+
+[C:\build\output\unity\unity\Modules\AssetDatabase\Editor\V2\LMDBHelpers.cpp line 590]
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEditor.Search.LMDBIndexStorage.get_Timestamp () [0x00006] in <cac2478c2cac47eba7f0f8dfc0885748>:0 
+  at UnityEditor.Search.SearchDatabase.IsFullBuildNeeded () [0x00014] in <cac2478c2cac47eba7f0f8dfc0885748>:0 
+  at UnityEditor.Search.SearchDatabase.LoadAsync () [0x00018] in <cac2478c2cac47eba7f0f8dfc0885748>:0 
+  at UnityEditor.Search.SearchDatabase.Reload (UnityEditor.Search.SearchDatabase+Settings settings) [0x00009] in <cac2478c2cac47eba7f0f8dfc0885748>:0 
+  at UnityEditor.Search.SearchDatabase.Reload (System.String settingsPath) [0x00007] in <cac2478c2cac47eba7f0f8dfc0885748>:0 
+  at UnityEditor.Search.SearchDatabase.Create (System.String settingsPath) [0x00014] in <cac2478c2cac47eba7f0f8dfc0885748>:0 
+  at UnityEditor.Search.SearchDatabase.AddDefaultIndexDatabaseIfNeeded (System.Collections.Generic.List`1[T] dbs, System.String defaultSearchDatabasePath) [0x00016] in <cac2478c2cac47eba7f0f8dfc0885748>:0 
+  at UnityEditor.Search.SearchDatabase+<EnumerateAll>d__78.MoveNext () [0x0007a] in <cac2478c2cac47eba7f0f8dfc0885748>:0 
+  at System.Linq.Enumerable.TryGetFirst[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Boolean& found) [0x00045] in <6bde52aea2b5439b9db9b3d84de5cc1b>:0 
+  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source) [0x00000] in <6bde52aea2b5439b9db9b3d84de5cc1b>:0 
+  at UnityEditor.Search.SearchDatabase.GetDefaultSearchDatabase () [0x00005] in <cac2478c2cac47eba7f0f8dfc0885748>:0 
+  at UnityEditor.Search.SearchInit.IndexationOnStartup () [0x0000a] in <cac2478c2cac47eba7f0f8dfc0885748>:0 
+  at UnityEditor.EditorApplication.Internal_CallDelayFunctions () [0x00029] in <a00644a855d2414893227ff267354e9d>:0 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+Created GICache directory at C:/Users/NULL/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.038s, timestamps: [28.785 - 28.822]
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "NYbskhyj"... (expires: 2026-12-10T19:09:11Z)
+[Licensing::Client] Successfully resolved entitlement details
+TrimDiskCacheJob: Current cache size 0mb
+Asset Pipeline Refresh (id=b59810ff948228f4697aa581eed0418a): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+MonoPathRemapper: Attempts to remap: 4380; Successful remaps: 0
+Serialized file version minimum: 23, current 23
+[LAYOUT] About to save layout C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/NULL/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '4c4863529adc9ac14970731e8a5da60e') in 0.006 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=e27b047e3559935d81d11e8d5dd7411e StaticDependenciesID=a4661aca7a2be7b6d5e28438e344ffeb 
+Refreshing native plugins compatible for Editor in 3.01 ms, found 3 plugins.
+Asset Pipeline Refresh (id=59eec87c8db77364f917018a6d6cc2f2): Total: 0.069 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+Error saving file Library/StateCache/SceneView/8c/8cd7c613bf844de3b80696e27a479d5e.json. Error: System.IO.DirectoryNotFoundException: Could not find a part of the path "C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\StateCache\SceneView\8c\8cd7c613bf844de3b80696e27a479d5e.json"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.IO.FileOptions options) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare,int,System.IO.FileOptions)
+  at System.IO.StreamWriter..ctor (System.String path, System.Boolean append, System.Text.Encoding encoding, System.Int32 bufferSize) [0x00055] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at System.IO.StreamWriter..ctor (System.String path, System.Boolean append, System.Text.Encoding encoding) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.StreamWriter..ctor(string,bool,System.Text.Encoding)
+  at System.IO.File.WriteAllText (System.String path, System.String contents, System.Text.Encoding encoding) [0x00034] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at UnityEditor.StateCache`1[T].SaveJsonState (System.String filePath, T value) [0x00013] in <a00644a855d2414893227ff267354e9d>:0 
+  at UnityEditor.StateCache`1[T].SetState (UnityEngine.Hash128 key, T obj) [0x00046] in <a00644a855d2414893227ff267354e9d>:0 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.StateCache`1<UnityEditor.SceneViewCameraState>:SetState (UnityEngine.Hash128,UnityEditor.SceneViewCameraState)
+UnityEditor.SceneViewStageHandling:SaveCameraState (UnityEditor.SceneView,UnityEditor.SceneManagement.Stage)
+UnityEditor.SceneViewStageHandling:OnDisable ()
+UnityEditor.SceneView:OnDisable ()
+
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+[Licensing::IpcConnector] LicenseClient-NULL-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-NULL channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 0000000000004568, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 00000000000001B0, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000004568, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 00000000000001B0, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 3908
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1796923118610,"processId":5712,"allocatedMemory":17007918,"memoryLabels":[{"Default":196142},{"Permanent":15516},{"NewDelete":70025},{"Thread":4206368},{"Manager":821568},{"VertexData":8},{"Geometry":824},{"Texture":24},{"Shader":859974},{"Material":132},{"GfxDevice":62824},{"GfxThread":2304},{"Animation":952},{"Audio":984},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":163144},{"Input":45280},{"JobScheduler":264},{"TextLib":27094},{"Mono":48},{"MonoCode":64},{"ScriptingNativeRuntime":1271576},{"BaseObject":48912},{"Resource":1444},{"Renderer":2504},{"Transform":4781},{"File":19293},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":706055},{"StaticString":3808},{"Utility":2675026},{"Curl":48},{"PoolAlloc":2360},{"AI":80},{"TypeTree":17165},{"ScriptManager":12688},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":7584},{"WebRequest":5542},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":540},{"Camera":729},{"Secure":2377},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14536},{"Identifiers":7152},{"EntityIdStore":33088},{"Gui":267855},{"EditorUtility":405755},{"VersionControl":8},{"Undo":931},{"AssetDatabase":4515421},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":36965},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":258},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3600},{"Windowing":456},{"Licensing":12948},{"AssetReference":32},{"IPCStream":32}]}
