@@ -1,18 +1,18 @@
 {
   "context": {
-    "projectPath": "C:/Users/NULL/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/4ce106f0-7249-41d6-93ec-9ea6d6bb52e8/3830e908-1f14-4a05-b2d2-3d28348d75b5/scratch-2026-12-06-a94f2f/Enemigo_LuisPlaza/Packages",
+    "projectPath": "C:/Users/NULL/Documents/Seguimiento/Packages",
     "unityVersion": "6000.6.10f1"
   },
   "inputs": [
-    "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Packages\\manifest.json",
-    "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Packages\\packages-lock.json",
+    "C:\\Users\\NULL\\Documents\\Seguimiento\\Packages\\manifest.json",
+    "C:\\Users\\NULL\\Documents\\Seguimiento\\Packages\\packages-lock.json",
     "C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.10f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\BuiltInPackagesCombined.sha1"
   ],
   "outputs": {
     "com.unity.cinemachine@6.6.0": {
       "name": "com.unity.cinemachine",
       "displayName": "Cinemachine",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.cinemachine@39083c3c55f9",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.cinemachine@39083c3c55f9",
       "fingerprint": "39083c3c55f91a37f9324a0c70598606527df6d7",
       "version": "6.6.0",
       "source": "builtin",
@@ -21,7 +21,7 @@
     "com.unity.ide.rider@3.0.40": {
       "name": "com.unity.ide.rider",
       "displayName": "JetBrains Rider Editor",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.ide.rider@e4950c6d131b",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.ide.rider@e4950c6d131b",
       "fingerprint": "e4950c6d131b925f19dd0b34bdf800110120f8de",
       "editorCompatibility": "2021.3.0a1",
       "version": "3.0.40",
@@ -31,7 +31,7 @@
     "com.unity.ide.visualstudio@2.0.28": {
       "name": "com.unity.ide.visualstudio",
       "displayName": "Visual Studio Editor",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.ide.visualstudio@b5edea5f33f4",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.ide.visualstudio@b5edea5f33f4",
       "fingerprint": "b5edea5f33f465d32f460eacd830347ed935b65f",
       "editorCompatibility": "2021.3.0a1",
       "version": "2.0.28",
@@ -41,7 +41,7 @@
     "com.unity.inputsystem@1.20.0": {
       "name": "com.unity.inputsystem",
       "displayName": "Input System",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.inputsystem@7a4e1a2a8194",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.inputsystem@7a4e1a2a8194",
       "fingerprint": "7a4e1a2a81941121ffc0721a14009b46299dada1",
       "editorCompatibility": "6000.0.0a1",
       "version": "1.20.0",
@@ -51,7 +51,7 @@
     "com.unity.render-pipelines.universal@17.6.0": {
       "name": "com.unity.render-pipelines.universal",
       "displayName": "Universal Render Pipeline",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.render-pipelines.universal@bb605c4bc710",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.render-pipelines.universal@bb605c4bc710",
       "fingerprint": "bb605c4bc710b9488ace87ffa99310b250f1a18f",
       "version": "17.6.0",
       "source": "builtin",
@@ -60,7 +60,7 @@
     "com.unity.ugui@2.6.0": {
       "name": "com.unity.ugui",
       "displayName": "uGUI",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.ugui@e13c0366db78",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.ugui@e13c0366db78",
       "fingerprint": "e13c0366db78fad22e5afdc9409c8472b9ee11ab",
       "version": "2.6.0",
       "source": "builtin",
@@ -69,7 +69,7 @@
     "com.unity.collab-proxy@2.13.6": {
       "name": "com.unity.collab-proxy",
       "displayName": "Unity Version Control",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.collab-proxy@4628d2ba6ea4",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.collab-proxy@4628d2ba6ea4",
       "fingerprint": "4628d2ba6ea45aaa16a8b78239d0f6f9c2176982",
       "editorCompatibility": "6000.0.0a1",
       "version": "2.13.6",
@@ -79,7 +79,7 @@
     "com.unity.modules.vectorgraphics@1.0.0": {
       "name": "com.unity.modules.vectorgraphics",
       "displayName": "Vector Graphics",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.modules.vectorgraphics",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.modules.vectorgraphics",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -87,7 +87,7 @@
     "com.unity.modules.uielements@1.0.0": {
       "name": "com.unity.modules.uielements",
       "displayName": "UIElements",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.modules.uielements",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.modules.uielements",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -95,7 +95,7 @@
     "com.unity.modules.imageconversion@1.0.0": {
       "name": "com.unity.modules.imageconversion",
       "displayName": "Image Conversion",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.modules.imageconversion",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.modules.imageconversion",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -103,7 +103,7 @@
     "com.unity.modules.imgui@1.0.0": {
       "name": "com.unity.modules.imgui",
       "displayName": "IMGUI",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.modules.imgui",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.modules.imgui",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -111,7 +111,7 @@
     "com.unity.modules.ui@1.0.0": {
       "name": "com.unity.modules.ui",
       "displayName": "UI",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.modules.ui",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.modules.ui",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -119,7 +119,7 @@
     "com.unity.modules.audio@1.0.0": {
       "name": "com.unity.modules.audio",
       "displayName": "Audio",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.modules.audio",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.modules.audio",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -127,7 +127,7 @@
     "com.unity.modules.physics2d@1.0.0": {
       "name": "com.unity.modules.physics2d",
       "displayName": "Physics 2D",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.modules.physics2d",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.modules.physics2d",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -135,7 +135,7 @@
     "com.unity.modules.physics@1.0.0": {
       "name": "com.unity.modules.physics",
       "displayName": "Physics",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.modules.physics",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.modules.physics",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -143,7 +143,7 @@
     "com.unity.render-pipelines.core@17.6.0": {
       "name": "com.unity.render-pipelines.core",
       "displayName": "Scriptable Render Pipeline Core",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.render-pipelines.core@edeb2f5104db",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.render-pipelines.core@edeb2f5104db",
       "fingerprint": "edeb2f5104db39793237469bac278b7a5e93a55c",
       "version": "17.6.0",
       "source": "builtin",
@@ -152,7 +152,7 @@
     "com.unity.shadergraph@17.6.0": {
       "name": "com.unity.shadergraph",
       "displayName": "Shader Graph",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.shadergraph@807b608040c3",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.shadergraph@807b608040c3",
       "fingerprint": "807b608040c302e059573e1a29d49c24d01e6511",
       "version": "17.6.0",
       "source": "builtin",
@@ -161,7 +161,7 @@
     "com.unity.render-pipelines.universal-config@17.6.0": {
       "name": "com.unity.render-pipelines.universal-config",
       "displayName": "Universal Render Pipeline Config",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.render-pipelines.universal-config@561422b74439",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.render-pipelines.universal-config@561422b74439",
       "fingerprint": "561422b74439f8598f45a82c4935ca6f1d86f212",
       "version": "17.6.0",
       "source": "builtin",
@@ -170,7 +170,7 @@
     "com.unity.test-framework@1.8.0": {
       "name": "com.unity.test-framework",
       "displayName": "Test Framework",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.test-framework@01a8b42f9cf6",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.test-framework@01a8b42f9cf6",
       "fingerprint": "01a8b42f9cf63ff6c81da13c94a521aa4e09d268",
       "version": "1.8.0",
       "source": "builtin",
@@ -179,7 +179,7 @@
     "com.unity.ext.nunit@2.1.0": {
       "name": "com.unity.ext.nunit",
       "displayName": "Custom NUnit",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.ext.nunit@0198eae3b53e",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.ext.nunit@0198eae3b53e",
       "fingerprint": "0198eae3b53e4b243332e89e4af7bd396715ad55",
       "version": "2.1.0",
       "source": "builtin",
@@ -188,7 +188,7 @@
     "com.unity.splines@2.9.2": {
       "name": "com.unity.splines",
       "displayName": "Splines",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.splines@c3dd4719f1ee",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.splines@c3dd4719f1ee",
       "fingerprint": "c3dd4719f1eeb7b5e5368b51b18e07bb323eedf4",
       "editorCompatibility": "2022.3.0a1",
       "version": "2.9.2",
@@ -198,7 +198,7 @@
     "com.unity.modules.jsonserialize@1.0.0": {
       "name": "com.unity.modules.jsonserialize",
       "displayName": "JSONSerialize",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.modules.jsonserialize",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.modules.jsonserialize",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -206,7 +206,7 @@
     "com.unity.modules.hierarchycore@1.0.0": {
       "name": "com.unity.modules.hierarchycore",
       "displayName": "Hierarchy Core",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.modules.hierarchycore",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.modules.hierarchycore",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -214,7 +214,7 @@
     "com.unity.modules.animation@1.0.0": {
       "name": "com.unity.modules.animation",
       "displayName": "Animation",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.modules.animation",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.modules.animation",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -222,7 +222,7 @@
     "com.unity.modules.physicscore2d@1.0.0": {
       "name": "com.unity.modules.physicscore2d",
       "displayName": "Physics Core 2D",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.modules.physicscore2d",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.modules.physicscore2d",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -230,7 +230,7 @@
     "com.unity.searcher@4.9.5": {
       "name": "com.unity.searcher",
       "displayName": "Searcher",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.searcher@a463122f2c00",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.searcher@a463122f2c00",
       "fingerprint": "a463122f2c00f83398f41790942a0793431e70ea",
       "editorCompatibility": "6000.0.0a1",
       "version": "4.9.5",
@@ -240,7 +240,7 @@
     "com.unity.graph-authoring@1.0.0": {
       "name": "com.unity.graph-authoring",
       "displayName": "Graph Authoring",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.graph-authoring@cfd2588851ee",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.graph-authoring@cfd2588851ee",
       "fingerprint": "cfd2588851ee248c7989396b0917e843c54c1c6d",
       "version": "1.0.0",
       "source": "builtin",
@@ -249,7 +249,7 @@
     "com.unity.burst@2.0.0": {
       "name": "com.unity.burst",
       "displayName": "Burst",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.burst@626e66ab421b",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.burst@626e66ab421b",
       "fingerprint": "626e66ab421bf31cfa602bb20675290e2a514b01",
       "version": "2.0.0",
       "source": "builtin",
@@ -258,7 +258,7 @@
     "com.unity.collections@6.6.0": {
       "name": "com.unity.collections",
       "displayName": "Collections",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.collections@c70d71c1212e",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.collections@c70d71c1212e",
       "fingerprint": "c70d71c1212e53664084048ba2835d4f851eefa6",
       "version": "6.6.0",
       "source": "builtin",
@@ -267,7 +267,7 @@
     "com.unity.profiling.core@1.0.3": {
       "name": "com.unity.profiling.core",
       "displayName": "Unity Profiling Core API",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.profiling.core@8a49f7027d06",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.profiling.core@8a49f7027d06",
       "fingerprint": "8a49f7027d0618e2cb86aa9e4ed5fb4392e8121a",
       "editorCompatibility": "2020.1.0a1",
       "version": "1.0.3",
@@ -277,7 +277,7 @@
     "com.unity.mathematics@1.4.0": {
       "name": "com.unity.mathematics",
       "displayName": "Mathematics",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.mathematics@8306a64d0cd6",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.mathematics@8306a64d0cd6",
       "fingerprint": "8306a64d0cd683e2e50ce0d909c1f82e70f75669",
       "version": "1.4.0",
       "source": "builtin",
@@ -286,7 +286,7 @@
     "com.unity.settings-manager@2.1.1": {
       "name": "com.unity.settings-manager",
       "displayName": "Settings Manager",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.settings-manager@0b8638c5ce86",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.settings-manager@0b8638c5ce86",
       "fingerprint": "0b8638c5ce86009d785da17b17aaf629047f64ce",
       "editorCompatibility": "2022.3.0a1",
       "version": "2.1.1",
@@ -296,7 +296,7 @@
     "com.unity.nuget.mono-cecil@1.11.6": {
       "name": "com.unity.nuget.mono-cecil",
       "displayName": "Mono Cecil",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.nuget.mono-cecil@ecb9724e46ff",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.nuget.mono-cecil@ecb9724e46ff",
       "fingerprint": "ecb9724e46fff855c46a4f37f0a3377a3cfffc06",
       "editorCompatibility": "2019.4.0a1",
       "version": "1.11.6",
@@ -306,7 +306,7 @@
     "com.unity.test-framework.performance@6.6.0": {
       "name": "com.unity.test-framework.performance",
       "displayName": "Performance testing API",
-      "resolvedPath": "C:\\Users\\NULL\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\\3830e908-1f14-4a05-b2d2-3d28348d75b5\\scratch-2026-12-06-a94f2f\\Enemigo_LuisPlaza\\Library\\PackageCache\\com.unity.test-framework.performance@816c370aad5b",
+      "resolvedPath": "C:\\Users\\NULL\\Documents\\Seguimiento\\Library\\PackageCache\\com.unity.test-framework.performance@816c370aad5b",
       "fingerprint": "816c370aad5bf8dd4700e355114511008d41f388",
       "version": "6.6.0",
       "source": "builtin",

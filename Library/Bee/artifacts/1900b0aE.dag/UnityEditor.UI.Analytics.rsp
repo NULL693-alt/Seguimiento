@@ -474,7 +474,7 @@
 /debug:portable
 /nologo
 /RuntimeMetadataVersion:v4.0.30319
--ruleset:"C:/Users/NULL/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/4ce106f0-7249-41d6-93ec-9ea6d6bb52e8/3830e908-1f14-4a05-b2d2-3d28348d75b5/scratch-2026-12-06-a94f2f/Enemigo_LuisPlaza/Library/ImmutablePackage.ruleset"
+-ruleset:"C:/Users/NULL/Documents/Seguimiento/Library/ImmutablePackage.ruleset"
 /nowarn:0169
 /nowarn:0649
 /nowarn:0282

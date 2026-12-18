@@ -1,6 +1,6 @@
 m_ProjectFiles:
   m_ManifestFileStatus:
-    m_FilePath: C:/Users/NULL/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/4ce106f0-7249-41d6-93ec-9ea6d6bb52e8/3830e908-1f14-4a05-b2d2-3d28348d75b5/scratch-2026-12-06-a94f2f/Enemigo_LuisPlaza/Packages/manifest.json
+    m_FilePath: C:/Users/NULL/Documents/Seguimiento/Packages/manifest.json
     m_PathExists: 1
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
@@ -8,7 +8,7 @@ m_ProjectFiles:
       ticks: 639331990324708898
     m_Hash: 2071083873
   m_LockFileStatus:
-    m_FilePath: C:/Users/NULL/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/4ce106f0-7249-41d6-93ec-9ea6d6bb52e8/3830e908-1f14-4a05-b2d2-3d28348d75b5/scratch-2026-12-06-a94f2f/Enemigo_LuisPlaza/Packages/packages-lock.json
+    m_FilePath: C:/Users/NULL/Documents/Seguimiento/Packages/packages-lock.json
     m_PathExists: 1
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
@@ -19,7 +19,7 @@ m_EmbeddedPackageManifests:
   m_ManifestsStatus: {}
 m_LocalPackages:
   m_LocalFileStatus: []
-m_ProjectPath: C:/Users/NULL/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/4ce106f0-7249-41d6-93ec-9ea6d6bb52e8/3830e908-1f14-4a05-b2d2-3d28348d75b5/scratch-2026-12-06-a94f2f/Enemigo_LuisPlaza/Packages
+m_ProjectPath: C:/Users/NULL/Documents/Seguimiento/Packages
 m_EditorVersion: 6000.6.10f1 (40e81493c67d)
 m_ResolvedPackages:
 - packageId: com.unity.cinemachine@6.6.0
@@ -28,7 +28,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 6.6.0
   source: 2
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.cinemachine@39083c3c55f9
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.cinemachine@39083c3c55f9
   assetPath: Packages/com.unity.cinemachine
   name: com.unity.cinemachine
   displayName: Cinemachine
@@ -152,7 +152,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 3.0.40
   source: 1
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.ide.rider@e4950c6d131b
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.ide.rider@e4950c6d131b
   assetPath: Packages/com.unity.ide.rider
   name: com.unity.ide.rider
   displayName: JetBrains Rider Editor
@@ -303,7 +303,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 2.0.28
   source: 1
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.ide.visualstudio@b5edea5f33f4
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.ide.visualstudio@b5edea5f33f4
   assetPath: Packages/com.unity.ide.visualstudio
   name: com.unity.ide.visualstudio
   displayName: Visual Studio Editor
@@ -437,7 +437,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 1.20.0
   source: 1
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194
   assetPath: Packages/com.unity.inputsystem
   name: com.unity.inputsystem
   displayName: Input System
@@ -616,7 +616,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 17.6.0
   source: 2
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.render-pipelines.universal@bb605c4bc710
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.render-pipelines.universal@bb605c4bc710
   assetPath: Packages/com.unity.render-pipelines.universal
   name: com.unity.render-pipelines.universal
   displayName: Universal Render Pipeline
@@ -746,7 +746,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 2.6.0
   source: 2
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.ugui@e13c0366db78
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.ugui@e13c0366db78
   assetPath: Packages/com.unity.ugui
   name: com.unity.ugui
   displayName: uGUI
@@ -867,7 +867,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 2.13.6
   source: 1
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4
   assetPath: Packages/com.unity.collab-proxy
   name: com.unity.collab-proxy
   displayName: Unity Version Control
@@ -1067,7 +1067,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 1.0.0
   source: 2
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.modules.vectorgraphics
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.modules.vectorgraphics
   assetPath: Packages/com.unity.modules.vectorgraphics
   name: com.unity.modules.vectorgraphics
   displayName: Vector Graphics
@@ -1179,7 +1179,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 1.0.0
   source: 2
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.modules.uielements
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.modules.uielements
   assetPath: Packages/com.unity.modules.uielements
   name: com.unity.modules.uielements
   displayName: UIElements
@@ -1293,7 +1293,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 1.0.0
   source: 2
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.modules.imageconversion
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.modules.imageconversion
   assetPath: Packages/com.unity.modules.imageconversion
   name: com.unity.modules.imageconversion
   displayName: Image Conversion
@@ -1383,7 +1383,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 1.0.0
   source: 2
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.modules.imgui
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.modules.imgui
   assetPath: Packages/com.unity.modules.imgui
   name: com.unity.modules.imgui
   displayName: IMGUI
@@ -1473,7 +1473,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 1.0.0
   source: 2
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.modules.ui
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.modules.ui
   assetPath: Packages/com.unity.modules.ui
   name: com.unity.modules.ui
   displayName: UI
@@ -1563,7 +1563,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 1.0.0
   source: 2
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.modules.audio
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.modules.audio
   assetPath: Packages/com.unity.modules.audio
   name: com.unity.modules.audio
   displayName: Audio
@@ -1653,7 +1653,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 1.0.0
   source: 2
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.modules.physics2d
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.modules.physics2d
   assetPath: Packages/com.unity.modules.physics2d
   name: com.unity.modules.physics2d
   displayName: Physics 2D
@@ -1747,7 +1747,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 1.0.0
   source: 2
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.modules.physics
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.modules.physics
   assetPath: Packages/com.unity.modules.physics
   name: com.unity.modules.physics
   displayName: Physics
@@ -1837,7 +1837,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 17.6.0
   source: 2
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.render-pipelines.core@edeb2f5104db
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.render-pipelines.core@edeb2f5104db
   assetPath: Packages/com.unity.render-pipelines.core
   name: com.unity.render-pipelines.core
   displayName: Scriptable Render Pipeline Core
@@ -1953,7 +1953,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 17.6.0
   source: 2
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.shadergraph@807b608040c3
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.shadergraph@807b608040c3
   assetPath: Packages/com.unity.shadergraph
   name: com.unity.shadergraph
   displayName: Shader Graph
@@ -2073,7 +2073,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 17.6.0
   source: 2
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439
   assetPath: Packages/com.unity.render-pipelines.universal-config
   name: com.unity.render-pipelines.universal-config
   displayName: Universal Render Pipeline Config
@@ -2185,7 +2185,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 1.8.0
   source: 2
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.test-framework@01a8b42f9cf6
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.test-framework@01a8b42f9cf6
   assetPath: Packages/com.unity.test-framework
   name: com.unity.test-framework
   displayName: Test Framework
@@ -2289,7 +2289,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 2.1.0
   source: 2
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e
   assetPath: Packages/com.unity.ext.nunit
   name: com.unity.ext.nunit
   displayName: Custom NUnit
@@ -2382,7 +2382,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 2.9.2
   source: 1
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.splines@c3dd4719f1ee
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.splines@c3dd4719f1ee
   assetPath: Packages/com.unity.splines
   name: com.unity.splines
   displayName: Splines
@@ -2515,7 +2515,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 1.0.0
   source: 2
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.modules.jsonserialize
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.modules.jsonserialize
   assetPath: Packages/com.unity.modules.jsonserialize
   name: com.unity.modules.jsonserialize
   displayName: JSONSerialize
@@ -2605,7 +2605,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 1.0.0
   source: 2
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.modules.hierarchycore
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.modules.hierarchycore
   assetPath: Packages/com.unity.modules.hierarchycore
   name: com.unity.modules.hierarchycore
   displayName: Hierarchy Core
@@ -2695,7 +2695,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 1.0.0
   source: 2
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.modules.animation
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.modules.animation
   assetPath: Packages/com.unity.modules.animation
   name: com.unity.modules.animation
   displayName: Animation
@@ -2785,7 +2785,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 1.0.0
   source: 2
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.modules.physicscore2d
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.modules.physicscore2d
   assetPath: Packages/com.unity.modules.physicscore2d
   name: com.unity.modules.physicscore2d
   displayName: Physics Core 2D
@@ -2875,7 +2875,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 4.9.5
   source: 1
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.searcher@a463122f2c00
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.searcher@a463122f2c00
   assetPath: Packages/com.unity.searcher
   name: com.unity.searcher
   displayName: Searcher
@@ -2985,7 +2985,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 1.0.0
   source: 2
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee
   assetPath: Packages/com.unity.graph-authoring
   name: com.unity.graph-authoring
   displayName: Graph Authoring
@@ -3075,7 +3075,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 2.0.0
   source: 2
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.burst@626e66ab421b
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.burst@626e66ab421b
   assetPath: Packages/com.unity.burst
   name: com.unity.burst
   displayName: Burst
@@ -3165,7 +3165,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 6.6.0
   source: 2
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.collections@c70d71c1212e
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.collections@c70d71c1212e
   assetPath: Packages/com.unity.collections
   name: com.unity.collections
   displayName: Collections
@@ -3280,7 +3280,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 1.0.3
   source: 1
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.profiling.core@8a49f7027d06
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.profiling.core@8a49f7027d06
   assetPath: Packages/com.unity.profiling.core
   name: com.unity.profiling.core
   displayName: Unity Profiling Core API
@@ -3379,7 +3379,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 1.4.0
   source: 2
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.mathematics@8306a64d0cd6
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.mathematics@8306a64d0cd6
   assetPath: Packages/com.unity.mathematics
   name: com.unity.mathematics
   displayName: Mathematics
@@ -3470,7 +3470,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 2.1.1
   source: 1
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.settings-manager@0b8638c5ce86
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.settings-manager@0b8638c5ce86
   assetPath: Packages/com.unity.settings-manager
   name: com.unity.settings-manager
   displayName: Settings Manager
@@ -3571,7 +3571,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 1.11.6
   source: 1
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff
   assetPath: Packages/com.unity.nuget.mono-cecil
   name: com.unity.nuget.mono-cecil
   displayName: Mono Cecil
@@ -3674,7 +3674,7 @@ m_ResolvedPackages:
   isInstalled: 1
   version: 6.6.0
   source: 2
-  resolvedPath: C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.test-framework.performance@816c370aad5b
+  resolvedPath: C:\Users\NULL\Documents\Seguimiento\Library\PackageCache\com.unity.test-framework.performance@816c370aad5b
   assetPath: Packages/com.unity.test-framework.performance
   name: com.unity.test-framework.performance
   displayName: Performance testing API
