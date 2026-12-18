@@ -3,7 +3,7 @@ OS: 'Windows 11  (10.0.26200) Professional' Language: 'es' Physical Memory: 3256
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-10T17:18:58Z
+Date: 2026-12-18T13:45:58Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.6.10f1\Editor\Unity.exe
@@ -17,9 +17,9 @@ C:/Users/NULL/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/
 -logFile
 Logs/AssetImportWorkerHW1.log
 -srvPort
-54619
+55697
 -parentPid
-15788
+9496
 -analyticsCloudUserId
 4674009696913
 -analyticsLocalProjectId
@@ -81,14 +81,14 @@ C:/Users/NULL/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [2636]  Target information:
+Player connection [11884]  Target information:
 
-Player connection [2636]  * "[IP] 192.168.0.2 [Port] 0 [Flags] 2 [Guid] 1669980329 [EditorId] 1669980329 [Version] 1048832 [Id] WindowsEditor(7,NULL2006) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [11884]  * "[IP] 192.168.0.7 [Port] 0 [Flags] 2 [Guid] 1534095049 [EditorId] 1534095049 [Version] 1048832 [Id] WindowsEditor(7,NULL2006) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [2636]  * "[IP] 26.45.9.195 [Port] 0 [Flags] 2 [Guid] 1669980329 [EditorId] 1669980329 [Version] 1048832 [Id] WindowsEditor(7,NULL2006) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [11884]  * "[IP] 26.45.9.195 [Port] 0 [Flags] 2 [Guid] 1534095049 [EditorId] 1534095049 [Version] 1048832 [Id] WindowsEditor(7,NULL2006) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [2636] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [2636] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [11884] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [11884] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 7
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -103,7 +103,7 @@ Initialising UDS system complete:
   - Hashmap size: 4194304
   - Service connected: true
   - Service working directory: Library/DataStore/
-Refreshing native plugins compatible for Editor in 3.08 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 3.57 ms, found 3 plugins.
 [Physics::Module] Selected backend (deferred post-plugins).
 [Physics::Module] Name: PhysX
 [Physics::Module] Id: 0xf2b8ea05
@@ -123,19 +123,19 @@ Direct3D:
     Vendor:          Intel
     VRAM:            12118 MB
     App VRAM Budget: 11349 MB
-    Driver:          32.0.101.8860
+    Driver:          32.0.101.9261
 Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.10f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.10f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.10f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.10f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56208
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56784
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.10f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.10f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.003556 seconds.
+Registered in 0.003645 seconds.
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 Package Manager log level set to [2]
@@ -144,37 +144,36 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.532 seconds
-Domain Reload Profiling: 1193ms
-	BeginReloadAssembly (163ms)
-	RebuildCommonClasses (7ms)
-	RebuildNativeTypeToScriptingClass (19ms)
-	initialDomainReloadingComplete (92ms)
-	LoadAllAssembliesAndSetupDomain (380ms)
-		LoadAssemblies (154ms)
-		TypeCache.Refresh (257ms)
-			TypeCache.ScanAssembly (242ms)
+- Finished resetting the current domain, in  0.508 seconds
+Domain Reload Profiling: 1139ms
+	BeginReloadAssembly (150ms)
+	RebuildCommonClasses (6ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (94ms)
+	LoadAllAssembliesAndSetupDomain (363ms)
+		LoadAssemblies (144ms)
+		TypeCache.Refresh (245ms)
+			TypeCache.ScanAssembly (229ms)
 		AnalyzeDomain (1ms)
-	FinalizeReload (533ms)
+	FinalizeReload (509ms)
 		SetupLoadedEditorAssemblies (0ms)
-			LogAssemblyErrors (3ms)
 			InitializePlatformSupportModulesInManaged (3ms)
-			BeforeProcessingInitializeOnLoad (114ms)
-			ProcessInitializeOnLoadAttributes (118ms)
-			ProcessInitializeOnLoadMethodAttributes (198ms)
+			BeforeProcessingInitializeOnLoad (112ms)
+			ProcessInitializeOnLoadAttributes (105ms)
+			ProcessInitializeOnLoadMethodAttributes (190ms)
 Initializing Unity extensions:
 [Licensing::Module] Connecting to the Unity Licensing Client...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-NULL" at "2026-12-10T17:19:00.4367667Z"
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 3256, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.2.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-NULL" at "2026-12-18T13:45:59.9206574Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 868, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.19.0+4cc3dda
-  Session Id:              e450b417c8f74c58b188b127ccb3df9c
-  Correlation Id:          3ab1ea5383f7d6294e70757981d2675f
-  External correlation Id: 4451295267205725734
+  Session Id:              f12241aa3fc044678fbaf3aa3061fa18
+  Correlation Id:          fb1699e552be47fc328c431638290ef8
+  External correlation Id: 608014132375948485
   Machine Id:              XrM/IJPogLpwP8IQ+HbIud03sqQ=
 [Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-NULL" (connect: 0.00s, validation: 0.00s, handshake: 0.06s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-NULL-notifications" at "2026-12-10T17:19:00.4940958Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-NULL-notifications" at "2026-12-18T13:45:59.979778Z"
 [Licensing::Module] The re-connection attempt was successful.
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
@@ -199,13 +198,13 @@ UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&
 
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 2.46 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 2.34 ms, found 3 plugins.
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
-Refreshing native plugins compatible for Editor in 2.35 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 2.36 ms, found 3 plugins.
 System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar' threw an exception. ---> System.IO.DirectoryNotFoundException: Could not find a part of the path "C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Lib\Editor\localization\plastic-gui.en.txt"
   at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
   at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean isAsync, System.Boolean anonymous) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
@@ -231,216 +230,72 @@ UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlyS
 
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.766 seconds
-Domain Reload Profiling: 1631ms
-	BeginReloadAssembly (256ms)
+- Finished resetting the current domain, in  0.779 seconds
+Domain Reload Profiling: 1699ms
+	BeginReloadAssembly (284ms)
 		DisableScriptedObjects (11ms)
 		CreateAndSetChildDomain (43ms)
-	RebuildCommonClasses (10ms)
-	RebuildNativeTypeToScriptingClass (19ms)
-	initialDomainReloadingComplete (80ms)
-	LoadAllAssembliesAndSetupDomain (499ms)
-		LoadAssemblies (220ms)
-		TypeCache.Refresh (145ms)
-			TypeCache.ScanAssembly (132ms)
-		AnalyzeDomain (63ms)
-			BuildScriptInfoCaches (58ms)
-	FinalizeReload (767ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (99ms)
+	LoadAllAssembliesAndSetupDomain (509ms)
+		LoadAssemblies (250ms)
+		TypeCache.Refresh (160ms)
+			TypeCache.ScanAssembly (144ms)
+		AnalyzeDomain (60ms)
+			BuildScriptInfoCaches (56ms)
+	FinalizeReload (780ms)
 		SetupLoadedEditorAssemblies (0ms)
 			LogAssemblyErrors (3ms)
-			InitializePlatformSupportModulesInManaged (3ms)
-			BeforeProcessingInitializeOnLoad (123ms)
-			ProcessInitializeOnLoadAttributes (241ms)
-			ProcessInitializeOnLoadMethodAttributes (84ms)
-			AfterProcessingInitializeOnLoad (14ms)
+			BeforeProcessingInitializeOnLoad (111ms)
+			ProcessInitializeOnLoadAttributes (243ms)
+			ProcessInitializeOnLoadMethodAttributes (86ms)
+			AfterProcessingInitializeOnLoad (12ms)
 		AwakeInstancesAfterBackupRestoration (8ms)
 AcceleratorClientConnectionCallback - disconnected - :0
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Refreshing native plugins compatible for Editor in 2.53 ms, found 3 plugins.
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 2.38 ms, found 3 plugins.
 Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 4629 unused Assets / (6.8 MB). Loaded Objects now: 5554.
-Memory consumption went from 302.5 MB to 295.7 MB.
-Total: 9.571400 ms (FindLiveObjects: 0.811300 ms CreateObjectMapping: 0.443300 ms MarkObjects: 6.772200 ms  DeleteObjects: 1.395200 ms)
+Unloading 4627 unused Assets / (6.9 MB). Loaded Objects now: 5552.
+Memory consumption went from 303.3 MB to 296.3 MB.
+Total: 12.173300 ms (FindLiveObjects: 0.866000 ms CreateObjectMapping: 0.680500 ms MarkObjects: 8.615800 ms  DeleteObjects: 1.854200 ms)
 
 ========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 2.89 ms, found 3 plugins.
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 4617 unused Assets / (5.8 MB). Loaded Objects now: 5553.
-Memory consumption went from 300.8 MB to 295.0 MB.
-Total: 9.956000 ms (FindLiveObjects: 0.804200 ms CreateObjectMapping: 0.677200 ms MarkObjects: 6.271100 ms  DeleteObjects: 1.996800 ms)
-
-Prepare: number of updated asset objects reloaded= 0
+Received Import Request.
+  Time of request: 2026-12-18T13:55:39.1282067Z
+  Time since last request: 1197.96649739999998 seconds.
+  importAddress: GUID: acf5988f42467754dac40ce1593fe431 - Path: Assets/Materiales/Jugador_LP.mat - Importer: PreviewImporter
+Importing 'GUID: acf5988f42467754dac40ce1593fe431 - Path: Assets/Materiales/Jugador_LP.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: acf5988f42467754dac40ce1593fe431' -> (Import Result ID: '39eb56c534fe9cd9877f800704de04bb') in 0.547 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d4ed10ced7fdce84f7c4f0ece3b288ed DependenciesID=b501793d3dd767db7eb9f0213a025424 StaticDependenciesID=effd3ae52ded828f85f8165309ee9dde 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
 ========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-DirectoryNotFoundException: Could not find a part of the path "C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Lib\Editor\Unity.Plastic.Newtonsoft.Json.dll"
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
-  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
-  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00054] in <a00644a855d2414893227ff267354e9d>:0 
-  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00006] in <a00644a855d2414893227ff267354e9d>:0 
-UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
-
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 2.32 ms, found 3 plugins.
-Native extension for WindowsStandalone target not found
-Native extension for WebGL target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar' threw an exception. ---> System.IO.DirectoryNotFoundException: Could not find a part of the path "C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Lib\Editor\localization\plastic-gui.en.txt"
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean isAsync, System.Boolean anonymous) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
-  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess)
-  at Codice.Utils.LocalizationTranslator`1+FromTxt[T].GetTranslationsFromFile (System.String file, System.Boolean bLogExceptions) [0x0001e] in <fb1d2a5292364582990246a47acfa372>:0 
-  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFileOnDir (System.String localizationDirPath, System.String fileName, System.String culture) [0x00083] in <fb1d2a5292364582990246a47acfa372>:0 
-  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFile (System.String fileName, System.String culture) [0x00006] in <fb1d2a5292364582990246a47acfa372>:0 
-  at PlasticGui.PlasticLocalization.GetTranslator (System.String fileName, System.String culture) [0x0000e] in <fb1d2a5292364582990246a47acfa372>:0 
-  at PlasticGui.PlasticLocalization.GetString (PlasticGui.PlasticLocalization+Name name) [0x00001] in <fb1d2a5292364582990246a47acfa372>:0 
-  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbarButtonData.BuildDefault () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\UVCSToolbarButtonData.cs:17 
-  at Unity.PlasticSCM.Editor.Toolbar.ToolbarController..ctor (Unity.PlasticSCM.Editor.UVCSPlugin uvcsPlugin) [0x00060] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\ToolbarController.cs:445 
-  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\UVCSToolbar.cs:12 
-   --- End of inner exception stack trace ---
-  at Assets.Plugins.PlasticSCM.Editor.Toolbar.UVCSToolbarBoostrap..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UnityInternals\UVCSToolbarBoostrap.cs:15 
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogError (object)
-UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
-
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.762 seconds
-Domain Reload Profiling: 1636ms
-	BeginReloadAssembly (287ms)
-		DisableScriptedObjects (11ms)
-		CreateAndSetChildDomain (63ms)
-	RebuildCommonClasses (10ms)
-	RebuildNativeTypeToScriptingClass (18ms)
-	initialDomainReloadingComplete (87ms)
-	LoadAllAssembliesAndSetupDomain (471ms)
-		LoadAssemblies (240ms)
-		TypeCache.Refresh (9ms)
-		AnalyzeDomain (153ms)
-			BuildScriptInfoCaches (148ms)
-			ResolveRequiredComponents (3ms)
-	FinalizeReload (763ms)
-		SetupLoadedEditorAssemblies (0ms)
-			LogAssemblyErrors (3ms)
-			InitializePlatformSupportModulesInManaged (3ms)
-			BeforeProcessingInitializeOnLoad (128ms)
-			ProcessInitializeOnLoadAttributes (232ms)
-			ProcessInitializeOnLoadMethodAttributes (106ms)
-			AfterProcessingInitializeOnLoad (14ms)
-		AwakeInstancesAfterBackupRestoration (21ms)
-Refreshing native plugins compatible for Editor in 3.02 ms, found 3 plugins.
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 4626 unused Assets / (5.8 MB). Loaded Objects now: 5564.
-Memory consumption went from 311.7 MB to 306.0 MB.
-Total: 9.508600 ms (FindLiveObjects: 0.839300 ms CreateObjectMapping: 0.651500 ms MarkObjects: 6.475600 ms  DeleteObjects: 1.396200 ms)
-
-Prepare: number of updated asset objects reloaded= 0
+Received Import Request.
+  Time of request: 2026-12-18T13:55:39.6928156Z
+  Time since last request: 0.0006123 seconds.
+  importAddress: GUID: cf5ab874963f25f40a154b80d77e298b - Path: Assets/Materiales/Suelo_LP.mat - Importer: PreviewImporter
+Importing 'GUID: cf5ab874963f25f40a154b80d77e298b - Path: Assets/Materiales/Suelo_LP.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: cf5ab874963f25f40a154b80d77e298b' -> (Import Result ID: 'c5731df4063ab5f8be2e39f0ffa7c75b') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6893f0644a52b80160bcac0304be89d8 DependenciesID=02d5c6665ce6d3669f35031fdfd5564d StaticDependenciesID=70762ca00ea64bd1c8c5cfe2cba4853e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
 ========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 2.68 ms, found 3 plugins.
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 4616 unused Assets / (6.3 MB). Loaded Objects now: 5563.
-Memory consumption went from 313.7 MB to 307.4 MB.
-Total: 11.834400 ms (FindLiveObjects: 1.040200 ms CreateObjectMapping: 0.678100 ms MarkObjects: 8.283700 ms  DeleteObjects: 1.584600 ms)
-
-Prepare: number of updated asset objects reloaded= 0
+Received Import Request.
+  Time of request: 2026-12-18T13:55:39.7333738Z
+  Time since last request: 0.0014985 seconds.
+  importAddress: GUID: 628d278bc0e56424a817bb76bf586e27 - Path: Assets/Materiales/Ojo_LP.mat - Importer: PreviewImporter
+Importing 'GUID: 628d278bc0e56424a817bb76bf586e27 - Path: Assets/Materiales/Ojo_LP.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 628d278bc0e56424a817bb76bf586e27' -> (Import Result ID: '9589414d21098d56116b7fd984d88b8b') in 0.033 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=85ab9f66eee5509d10ec5df184208938 DependenciesID=f1bc3c09e03f2ff95b21dfd42fe99e99 StaticDependenciesID=da023e6938bb29c938d9fb5dc43aa822 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
 ========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-DirectoryNotFoundException: Could not find a part of the path "C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Lib\Editor\Unity.Plastic.Newtonsoft.Json.dll"
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
-  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
-  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00054] in <a00644a855d2414893227ff267354e9d>:0 
-  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00006] in <a00644a855d2414893227ff267354e9d>:0 
-UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
-
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 2.50 ms, found 3 plugins.
-Native extension for WindowsStandalone target not found
-Native extension for WebGL target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar' threw an exception. ---> System.IO.DirectoryNotFoundException: Could not find a part of the path "C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Lib\Editor\localization\plastic-gui.en.txt"
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean isAsync, System.Boolean anonymous) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
-  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess)
-  at Codice.Utils.LocalizationTranslator`1+FromTxt[T].GetTranslationsFromFile (System.String file, System.Boolean bLogExceptions) [0x0001e] in <fb1d2a5292364582990246a47acfa372>:0 
-  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFileOnDir (System.String localizationDirPath, System.String fileName, System.String culture) [0x00083] in <fb1d2a5292364582990246a47acfa372>:0 
-  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFile (System.String fileName, System.String culture) [0x00006] in <fb1d2a5292364582990246a47acfa372>:0 
-  at PlasticGui.PlasticLocalization.GetTranslator (System.String fileName, System.String culture) [0x0000e] in <fb1d2a5292364582990246a47acfa372>:0 
-  at PlasticGui.PlasticLocalization.GetString (PlasticGui.PlasticLocalization+Name name) [0x00001] in <fb1d2a5292364582990246a47acfa372>:0 
-  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbarButtonData.BuildDefault () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\UVCSToolbarButtonData.cs:17 
-  at Unity.PlasticSCM.Editor.Toolbar.ToolbarController..ctor (Unity.PlasticSCM.Editor.UVCSPlugin uvcsPlugin) [0x00060] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\ToolbarController.cs:445 
-  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\UVCSToolbar.cs:12 
-   --- End of inner exception stack trace ---
-  at Assets.Plugins.PlasticSCM.Editor.Toolbar.UVCSToolbarBoostrap..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UnityInternals\UVCSToolbarBoostrap.cs:15 
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogError (object)
-UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
-
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.756 seconds
-Domain Reload Profiling: 1732ms
-	BeginReloadAssembly (306ms)
-		DisableScriptedObjects (11ms)
-		CreateAndSetChildDomain (59ms)
-	RebuildCommonClasses (11ms)
-	RebuildNativeTypeToScriptingClass (26ms)
-	initialDomainReloadingComplete (99ms)
-	LoadAllAssembliesAndSetupDomain (533ms)
-		LoadAssemblies (267ms)
-		TypeCache.Refresh (13ms)
-		AnalyzeDomain (186ms)
-			BuildScriptInfoCaches (181ms)
-			ResolveRequiredComponents (3ms)
-	FinalizeReload (757ms)
-		SetupLoadedEditorAssemblies (0ms)
-			LogAssemblyErrors (3ms)
-			BeforeProcessingInitializeOnLoad (128ms)
-			ProcessInitializeOnLoadAttributes (254ms)
-			ProcessInitializeOnLoadMethodAttributes (93ms)
-			AfterProcessingInitializeOnLoad (13ms)
-		AwakeInstancesAfterBackupRestoration (20ms)
-Refreshing native plugins compatible for Editor in 2.98 ms, found 3 plugins.
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 4625 unused Assets / (5.9 MB). Loaded Objects now: 5565.
-Memory consumption went from 319.6 MB to 313.7 MB.
-Total: 8.966800 ms (FindLiveObjects: 0.975400 ms CreateObjectMapping: 0.677900 ms MarkObjects: 5.734100 ms  DeleteObjects: 1.419500 ms)
-
-Prepare: number of updated asset objects reloaded= 0
+Received Import Request.
+  Time of request: 2026-12-18T13:55:39.7845624Z
+  Time since last request: 0.0011043 seconds.
+  importAddress: GUID: 8a8cfb98f65234845be553394db7abca - Path: Assets/Materiales/Marca_LP.mat - Importer: PreviewImporter
+Importing 'GUID: 8a8cfb98f65234845be553394db7abca - Path: Assets/Materiales/Marca_LP.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8a8cfb98f65234845be553394db7abca' -> (Import Result ID: '714af26a3c716a1d5ffed69ea54b0350') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=728eda00e1b807339f8df35aeb3eb5d3 DependenciesID=0edca29910b3b43d4d5c1f6381c85384 StaticDependenciesID=5179009e87221bda2dbeb6b6cb3b7710 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
@@ -459,7 +314,7 @@ UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&
 
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 2.60 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 3.00 ms, found 3 plugins.
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
@@ -490,121 +345,306 @@ UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlyS
 
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.810 seconds
-Domain Reload Profiling: 1734ms
-	BeginReloadAssembly (295ms)
-		DisableScriptedObjects (11ms)
-		CreateAndSetChildDomain (62ms)
+- Finished resetting the current domain, in  0.969 seconds
+Domain Reload Profiling: 2322ms
+	BeginReloadAssembly (494ms)
+		DisableScriptedObjects (31ms)
+		CreateAndSetChildDomain (72ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (98ms)
+	initialDomainReloadingComplete (109ms)
+	LoadAllAssembliesAndSetupDomain (638ms)
+		LoadAssemblies (445ms)
+		TypeCache.Refresh (13ms)
+		AnalyzeDomain (241ms)
+			BuildScriptInfoCaches (236ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (971ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (174ms)
+			ProcessInitializeOnLoadAttributes (313ms)
+			ProcessInitializeOnLoadMethodAttributes (127ms)
+			AfterProcessingInitializeOnLoad (20ms)
+		AwakeInstancesAfterBackupRestoration (24ms)
+Refreshing native plugins compatible for Editor in 3.18 ms, found 3 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4627 unused Assets / (5.4 MB). Loaded Objects now: 5630.
+Memory consumption went from 321.1 MB to 315.7 MB.
+Total: 12.726400 ms (FindLiveObjects: 0.970900 ms CreateObjectMapping: 0.868100 ms MarkObjects: 7.167200 ms  DeleteObjects: 3.374800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 3.73 ms, found 3 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (3.0 MB). Loaded Objects now: 5630.
+Memory consumption went from 319.9 MB to 316.9 MB.
+Total: 10.144800 ms (FindLiveObjects: 0.990600 ms CreateObjectMapping: 0.216500 ms MarkObjects: 8.158700 ms  DeleteObjects: 0.630000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.collections@c70d71c1212e\Unity.Collections.LowLevel.ILSupport\Unity.Collections.LowLevel.ILSupport.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00054] in <a00644a855d2414893227ff267354e9d>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00006] in <a00644a855d2414893227ff267354e9d>:0 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.19 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar' threw an exception. ---> System.IO.DirectoryNotFoundException: Could not find a part of the path "C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Lib\Editor\localization\plastic-gui.en.txt"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean isAsync, System.Boolean anonymous) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess)
+  at Codice.Utils.LocalizationTranslator`1+FromTxt[T].GetTranslationsFromFile (System.String file, System.Boolean bLogExceptions) [0x0001e] in <fb1d2a5292364582990246a47acfa372>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFileOnDir (System.String localizationDirPath, System.String fileName, System.String culture) [0x00083] in <fb1d2a5292364582990246a47acfa372>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFile (System.String fileName, System.String culture) [0x00006] in <fb1d2a5292364582990246a47acfa372>:0 
+  at PlasticGui.PlasticLocalization.GetTranslator (System.String fileName, System.String culture) [0x0000e] in <fb1d2a5292364582990246a47acfa372>:0 
+  at PlasticGui.PlasticLocalization.GetString (PlasticGui.PlasticLocalization+Name name) [0x00001] in <fb1d2a5292364582990246a47acfa372>:0 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbarButtonData.BuildDefault () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\UVCSToolbarButtonData.cs:17 
+  at Unity.PlasticSCM.Editor.Toolbar.ToolbarController..ctor (Unity.PlasticSCM.Editor.UVCSPlugin uvcsPlugin) [0x00060] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\ToolbarController.cs:445 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\UVCSToolbar.cs:12 
+   --- End of inner exception stack trace ---
+  at Assets.Plugins.PlasticSCM.Editor.Toolbar.UVCSToolbarBoostrap..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UnityInternals\UVCSToolbarBoostrap.cs:15 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
+
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.804 seconds
+Domain Reload Profiling: 1938ms
+	BeginReloadAssembly (393ms)
+		DisableScriptedObjects (16ms)
+		CreateAndSetChildDomain (109ms)
 	RebuildCommonClasses (11ms)
 	RebuildNativeTypeToScriptingClass (20ms)
-	initialDomainReloadingComplete (92ms)
-	LoadAllAssembliesAndSetupDomain (506ms)
-		LoadAssemblies (247ms)
-		TypeCache.Refresh (12ms)
-		AnalyzeDomain (158ms)
-			BuildScriptInfoCaches (154ms)
-			ResolveRequiredComponents (3ms)
-	FinalizeReload (811ms)
+	initialDomainReloadingComplete (118ms)
+	LoadAllAssembliesAndSetupDomain (590ms)
+		LoadAssemblies (284ms)
+		TypeCache.Refresh (96ms)
+			TypeCache.ScanAssembly (83ms)
+		AnalyzeDomain (162ms)
+			BuildScriptInfoCaches (155ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (805ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			BeforeProcessingInitializeOnLoad (138ms)
+			ProcessInitializeOnLoadAttributes (266ms)
+			ProcessInitializeOnLoadMethodAttributes (98ms)
+			AfterProcessingInitializeOnLoad (14ms)
+		AwakeInstancesAfterBackupRestoration (21ms)
+Refreshing native plugins compatible for Editor in 2.52 ms, found 3 plugins.
+Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5023 unused Assets / (6.8 MB). Loaded Objects now: 6026.
+Memory consumption went from 332.4 MB to 325.6 MB.
+Total: 12.481300 ms (FindLiveObjects: 1.001500 ms CreateObjectMapping: 0.832900 ms MarkObjects: 8.277700 ms  DeleteObjects: 2.194200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-18T13:59:19.1343881Z
+  Time since last request: 219.3128083 seconds.
+  importAddress: GUID: b44596c9a4dd27846949ba43c1f6897e - Path: Assets/Character/Idle (1).fbx - Importer: PreviewImporter
+Importing 'GUID: b44596c9a4dd27846949ba43c1f6897e - Path: Assets/Character/Idle (1).fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b44596c9a4dd27846949ba43c1f6897e' -> (Import Result ID: 'bae9d81f38edf83ce9a51f7710992cbf') in 0.053 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b7723a9f3cb422721358cfc5382772fc DependenciesID=d3bd914017fd14961c1f39c27433c0d5 StaticDependenciesID=f3b4e00f80fb552d344d1134235798f6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 135
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-18T13:59:19.2014943Z
+  Time since last request: 0.0002441 seconds.
+  importAddress: GUID: 472e6a8c022f06b488dd5e7a7a262f01 - Path: Assets/Character/Walking (1).fbx - Importer: PreviewImporter
+Importing 'GUID: 472e6a8c022f06b488dd5e7a7a262f01 - Path: Assets/Character/Walking (1).fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 472e6a8c022f06b488dd5e7a7a262f01' -> (Import Result ID: '78110d72122130c52d89a4cfcaded46c') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ebbe0696e1588c5e3ecaf4da02adc7fa DependenciesID=c0c158daf1b39713ac1e741fb20e46ab StaticDependenciesID=5bd3da5865db9bb629f113373e79bc06 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 135
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-18T14:02:02.1051976Z
+  Time since last request: 162.88827689999999 seconds.
+  importAddress: GUID: f2a75f8129f70284bb04b48200859d6a - Path: Assets/Character/Textura/Ch24_1001_Glossiness.png - Importer: PreviewImporter
+Importing 'GUID: f2a75f8129f70284bb04b48200859d6a - Path: Assets/Character/Textura/Ch24_1001_Glossiness.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f2a75f8129f70284bb04b48200859d6a' -> (Import Result ID: 'dd58911b84f0d44f6ac3c8ef945edbfc') in 0.041 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7c89cbf337dbe1f3c752ff2490bb860a DependenciesID=7522ea6dd5e3b40e252e3a0eb4ef478c StaticDependenciesID=dc103d14895fdbc74afc4dd820a03b1c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-18T14:02:02.1602303Z
+  Time since last request: 0.0005391 seconds.
+  importAddress: GUID: b65a94af150e8954c9f6c429d677f5fc - Path: Assets/Character/Textura/Ch24_Body.mat - Importer: PreviewImporter
+Importing 'GUID: b65a94af150e8954c9f6c429d677f5fc - Path: Assets/Character/Textura/Ch24_Body.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b65a94af150e8954c9f6c429d677f5fc' -> (Import Result ID: '71a3e2a4938198b4e53b7500178ddc3e') in 4.241 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e756777aa5492c8549c79f4e897bcfae DependenciesID=6ea3b59ad6953febfee1678d0cd44653 StaticDependenciesID=5ef8cf5a9bcd35b1555b799a854c8ac4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.93 ms, found 3 plugins.
+Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 26 unused Assets / (3.1 MB). Loaded Objects now: 6136.
+Memory consumption went from 339.3 MB to 336.2 MB.
+Total: 12.010300 ms (FindLiveObjects: 1.041700 ms CreateObjectMapping: 0.337800 ms MarkObjects: 9.587100 ms  DeleteObjects: 0.817100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.63 ms, found 3 plugins.
+Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 26 unused Assets / (3.1 MB). Loaded Objects now: 6136.
+Memory consumption went from 341.2 MB to 338.0 MB.
+Total: 11.250500 ms (FindLiveObjects: 0.801300 ms CreateObjectMapping: 0.406700 ms MarkObjects: 8.951600 ms  DeleteObjects: 0.891900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.84 ms, found 3 plugins.
+Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 26 unused Assets / (3.1 MB). Loaded Objects now: 6136.
+Memory consumption went from 343.0 MB to 339.9 MB.
+Total: 14.897200 ms (FindLiveObjects: 0.982600 ms CreateObjectMapping: 0.781900 ms MarkObjects: 11.051600 ms  DeleteObjects: 1.718800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.collections@c70d71c1212e\Unity.Collections.LowLevel.ILSupport\Unity.Collections.LowLevel.ILSupport.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00054] in <a00644a855d2414893227ff267354e9d>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00006] in <a00644a855d2414893227ff267354e9d>:0 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.81 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar' threw an exception. ---> System.IO.DirectoryNotFoundException: Could not find a part of the path "C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Lib\Editor\localization\plastic-gui.en.txt"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean isAsync, System.Boolean anonymous) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess)
+  at Codice.Utils.LocalizationTranslator`1+FromTxt[T].GetTranslationsFromFile (System.String file, System.Boolean bLogExceptions) [0x0001e] in <fb1d2a5292364582990246a47acfa372>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFileOnDir (System.String localizationDirPath, System.String fileName, System.String culture) [0x00083] in <fb1d2a5292364582990246a47acfa372>:0 
+  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFile (System.String fileName, System.String culture) [0x00006] in <fb1d2a5292364582990246a47acfa372>:0 
+  at PlasticGui.PlasticLocalization.GetTranslator (System.String fileName, System.String culture) [0x0000e] in <fb1d2a5292364582990246a47acfa372>:0 
+  at PlasticGui.PlasticLocalization.GetString (PlasticGui.PlasticLocalization+Name name) [0x00001] in <fb1d2a5292364582990246a47acfa372>:0 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbarButtonData.BuildDefault () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\UVCSToolbarButtonData.cs:17 
+  at Unity.PlasticSCM.Editor.Toolbar.ToolbarController..ctor (Unity.PlasticSCM.Editor.UVCSPlugin uvcsPlugin) [0x00060] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\ToolbarController.cs:445 
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\UVCSToolbar.cs:12 
+   --- End of inner exception stack trace ---
+  at Assets.Plugins.PlasticSCM.Editor.Toolbar.UVCSToolbarBoostrap..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UnityInternals\UVCSToolbarBoostrap.cs:15 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
+
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.975 seconds
+Domain Reload Profiling: 2042ms
+	BeginReloadAssembly (346ms)
+		DisableScriptedObjects (32ms)
+		CreateAndSetChildDomain (82ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (106ms)
+	LoadAllAssembliesAndSetupDomain (585ms)
+		LoadAssemblies (290ms)
+		TypeCache.Refresh (13ms)
+		AnalyzeDomain (188ms)
+			BuildScriptInfoCaches (182ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (977ms)
 		SetupLoadedEditorAssemblies (0ms)
 			LogAssemblyErrors (5ms)
-			InitializePlatformSupportModulesInManaged (3ms)
-			BeforeProcessingInitializeOnLoad (132ms)
-			ProcessInitializeOnLoadAttributes (263ms)
-			ProcessInitializeOnLoadMethodAttributes (103ms)
-			AfterProcessingInitializeOnLoad (15ms)
-		AwakeInstancesAfterBackupRestoration (24ms)
-Refreshing native plugins compatible for Editor in 2.37 ms, found 3 plugins.
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 4625 unused Assets / (6.0 MB). Loaded Objects now: 5567.
-Memory consumption went from 324.8 MB to 318.7 MB.
-Total: 9.996600 ms (FindLiveObjects: 0.780700 ms CreateObjectMapping: 0.586100 ms MarkObjects: 6.899500 ms  DeleteObjects: 1.574400 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-[Licensing::Client] Successfully resolved entitlement details
-Begin MonoManager ReloadAssembly
-DirectoryNotFoundException: Could not find a part of the path "C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Lib\Editor\Unity.Plastic.Newtonsoft.Json.dll"
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
-  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
-  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00054] in <a00644a855d2414893227ff267354e9d>:0 
-  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00006] in <a00644a855d2414893227ff267354e9d>:0 
-UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
-
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 3.11 ms, found 3 plugins.
-Native extension for WindowsStandalone target not found
-Native extension for WebGL target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar' threw an exception. ---> System.IO.DirectoryNotFoundException: Could not find a part of the path "C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Lib\Editor\localization\plastic-gui.en.txt"
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean isAsync, System.Boolean anonymous) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
-  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess)
-  at Codice.Utils.LocalizationTranslator`1+FromTxt[T].GetTranslationsFromFile (System.String file, System.Boolean bLogExceptions) [0x0001e] in <fb1d2a5292364582990246a47acfa372>:0 
-  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFileOnDir (System.String localizationDirPath, System.String fileName, System.String culture) [0x00083] in <fb1d2a5292364582990246a47acfa372>:0 
-  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFile (System.String fileName, System.String culture) [0x00006] in <fb1d2a5292364582990246a47acfa372>:0 
-  at PlasticGui.PlasticLocalization.GetTranslator (System.String fileName, System.String culture) [0x0000e] in <fb1d2a5292364582990246a47acfa372>:0 
-  at PlasticGui.PlasticLocalization.GetString (PlasticGui.PlasticLocalization+Name name) [0x00001] in <fb1d2a5292364582990246a47acfa372>:0 
-  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbarButtonData.BuildDefault () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\UVCSToolbarButtonData.cs:17 
-  at Unity.PlasticSCM.Editor.Toolbar.ToolbarController..ctor (Unity.PlasticSCM.Editor.UVCSPlugin uvcsPlugin) [0x00060] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\ToolbarController.cs:445 
-  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\UVCSToolbar.cs:12 
-   --- End of inner exception stack trace ---
-  at Assets.Plugins.PlasticSCM.Editor.Toolbar.UVCSToolbarBoostrap..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UnityInternals\UVCSToolbarBoostrap.cs:15 
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogError (object)
-UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
-
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  1.254 seconds
-Domain Reload Profiling: 2908ms
-	BeginReloadAssembly (413ms)
-		DisableScriptedObjects (16ms)
-		CreateAndSetChildDomain (91ms)
-	RebuildCommonClasses (19ms)
-	RebuildNativeTypeToScriptingClass (29ms)
-	initialDomainReloadingComplete (150ms)
-	LoadAllAssembliesAndSetupDomain (1041ms)
-		LoadAssemblies (529ms)
-		TypeCache.Refresh (25ms)
-		AnalyzeDomain (303ms)
-			BuildScriptInfoCaches (295ms)
-			ResolveRequiredComponents (5ms)
-	FinalizeReload (1256ms)
-		SetupLoadedEditorAssemblies (0ms)
-			LogAssemblyErrors (4ms)
 			InitializePlatformSupportModulesInManaged (4ms)
-			BeforeProcessingInitializeOnLoad (246ms)
-			ProcessInitializeOnLoadAttributes (429ms)
-			ProcessInitializeOnLoadMethodAttributes (131ms)
-			AfterProcessingInitializeOnLoad (18ms)
-		AwakeInstancesAfterBackupRestoration (39ms)
-Refreshing native plugins compatible for Editor in 3.55 ms, found 3 plugins.
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 4625 unused Assets / (6.2 MB). Loaded Objects now: 5569.
-Memory consumption went from 329.8 MB to 323.7 MB.
-Total: 11.087400 ms (FindLiveObjects: 1.081600 ms CreateObjectMapping: 0.792500 ms MarkObjects: 6.789700 ms  DeleteObjects: 2.239600 ms)
+			BeforeProcessingInitializeOnLoad (169ms)
+			ProcessInitializeOnLoadAttributes (315ms)
+			ProcessInitializeOnLoadMethodAttributes (102ms)
+			AfterProcessingInitializeOnLoad (16ms)
+		AwakeInstancesAfterBackupRestoration (31ms)
+Refreshing native plugins compatible for Editor in 2.63 ms, found 3 plugins.
+Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5023 unused Assets / (6.6 MB). Loaded Objects now: 6050.
+Memory consumption went from 345.2 MB to 338.6 MB.
+Total: 16.646000 ms (FindLiveObjects: 1.479200 ms CreateObjectMapping: 1.107700 ms MarkObjects: 10.724700 ms  DeleteObjects: 2.934200 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.62 ms, found 3 plugins.
+Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 26 unused Assets / (3.1 MB). Loaded Objects now: 6050.
+Memory consumption went from 343.7 MB to 340.7 MB.
+Total: 10.348900 ms (FindLiveObjects: 0.954500 ms CreateObjectMapping: 0.401900 ms MarkObjects: 7.294400 ms  DeleteObjects: 1.378200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
 [Licensing::Client] Successfully resolved entitlement details
 Begin MonoManager ReloadAssembly
-DirectoryNotFoundException: Could not find a part of the path "C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Lib\Editor\Unity.Plastic.Newtonsoft.Json.dll"
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.collections@c70d71c1212e\Unity.Collections.LowLevel.ILSupport\Unity.Collections.LowLevel.ILSupport.dll"
   at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
   at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
   at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
@@ -615,11 +655,18 @@ DirectoryNotFoundException: Could not find a part of the path "C:\Users\NULL\App
   at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00006] in <a00644a855d2414893227ff267354e9d>:0 
 UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
 
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 2.95 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 2.29 ms, found 3 plugins.
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
@@ -648,138 +695,121 @@ UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlyS
 
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.858 seconds
-Domain Reload Profiling: 1880ms
-	BeginReloadAssembly (326ms)
-		DisableScriptedObjects (15ms)
-		CreateAndSetChildDomain (74ms)
-	RebuildCommonClasses (11ms)
-	RebuildNativeTypeToScriptingClass (19ms)
-	initialDomainReloadingComplete (105ms)
-	LoadAllAssembliesAndSetupDomain (561ms)
-		LoadAssemblies (276ms)
-		TypeCache.Refresh (12ms)
-		AnalyzeDomain (191ms)
-			BuildScriptInfoCaches (186ms)
-			ResolveRequiredComponents (3ms)
-	FinalizeReload (859ms)
-		SetupLoadedEditorAssemblies (0ms)
-			LogAssemblyErrors (3ms)
-			InitializePlatformSupportModulesInManaged (3ms)
-			BeforeProcessingInitializeOnLoad (160ms)
-			ProcessInitializeOnLoadAttributes (257ms)
-			ProcessInitializeOnLoadMethodAttributes (108ms)
-			AfterProcessingInitializeOnLoad (22ms)
-			EditorAssembliesLoaded (3ms)
-		AwakeInstancesAfterBackupRestoration (28ms)
-Refreshing native plugins compatible for Editor in 2.96 ms, found 3 plugins.
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 4625 unused Assets / (5.7 MB). Loaded Objects now: 5571.
-Memory consumption went from 335.0 MB to 329.3 MB.
-Total: 11.900600 ms (FindLiveObjects: 0.951300 ms CreateObjectMapping: 0.870700 ms MarkObjects: 7.984700 ms  DeleteObjects: 1.926500 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-[Licensing::Client] Successfully resolved entitlement details
-Begin MonoManager ReloadAssembly
-DirectoryNotFoundException: Could not find a part of the path "C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Lib\Editor\Unity.Plastic.Newtonsoft.Json.dll"
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
-  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
-  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00054] in <a00644a855d2414893227ff267354e9d>:0 
-  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00006] in <a00644a855d2414893227ff267354e9d>:0 
-UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
-
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 2.08 ms, found 3 plugins.
-Native extension for WindowsStandalone target not found
-Native extension for WebGL target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar' threw an exception. ---> System.IO.DirectoryNotFoundException: Could not find a part of the path "C:\Users\NULL\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\4ce106f0-7249-41d6-93ec-9ea6d6bb52e8\3830e908-1f14-4a05-b2d2-3d28348d75b5\scratch-2026-12-06-a94f2f\Enemigo_LuisPlaza\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Lib\Editor\localization\plastic-gui.en.txt"
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean isAsync, System.Boolean anonymous) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access) [0x00000] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
-  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess)
-  at Codice.Utils.LocalizationTranslator`1+FromTxt[T].GetTranslationsFromFile (System.String file, System.Boolean bLogExceptions) [0x0001e] in <fb1d2a5292364582990246a47acfa372>:0 
-  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFileOnDir (System.String localizationDirPath, System.String fileName, System.String culture) [0x00083] in <fb1d2a5292364582990246a47acfa372>:0 
-  at Codice.Utils.LocalizationTranslator`1[T].BuildFromLocalizationFile (System.String fileName, System.String culture) [0x00006] in <fb1d2a5292364582990246a47acfa372>:0 
-  at PlasticGui.PlasticLocalization.GetTranslator (System.String fileName, System.String culture) [0x0000e] in <fb1d2a5292364582990246a47acfa372>:0 
-  at PlasticGui.PlasticLocalization.GetString (PlasticGui.PlasticLocalization+Name name) [0x00001] in <fb1d2a5292364582990246a47acfa372>:0 
-  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbarButtonData.BuildDefault () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\UVCSToolbarButtonData.cs:17 
-  at Unity.PlasticSCM.Editor.Toolbar.ToolbarController..ctor (Unity.PlasticSCM.Editor.UVCSPlugin uvcsPlugin) [0x00060] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\ToolbarController.cs:445 
-  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UVCSToolbar\UVCSToolbar.cs:12 
-   --- End of inner exception stack trace ---
-  at Assets.Plugins.PlasticSCM.Editor.Toolbar.UVCSToolbarBoostrap..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Editor\UnityInternals\UVCSToolbarBoostrap.cs:15 
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogError (object)
-UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
-
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.887 seconds
-Domain Reload Profiling: 1929ms
-	BeginReloadAssembly (347ms)
-		DisableScriptedObjects (15ms)
-		CreateAndSetChildDomain (84ms)
-	RebuildCommonClasses (16ms)
-	RebuildNativeTypeToScriptingClass (19ms)
-	initialDomainReloadingComplete (110ms)
-	LoadAllAssembliesAndSetupDomain (549ms)
-		LoadAssemblies (285ms)
+- Finished resetting the current domain, in  0.946 seconds
+Domain Reload Profiling: 2052ms
+	BeginReloadAssembly (365ms)
+		DisableScriptedObjects (17ms)
+		CreateAndSetChildDomain (78ms)
+	RebuildCommonClasses (12ms)
+	RebuildNativeTypeToScriptingClass (25ms)
+	initialDomainReloadingComplete (116ms)
+	LoadAllAssembliesAndSetupDomain (588ms)
+		LoadAssemblies (299ms)
 		TypeCache.Refresh (13ms)
-		AnalyzeDomain (184ms)
-			BuildScriptInfoCaches (178ms)
+		AnalyzeDomain (200ms)
+			BuildScriptInfoCaches (194ms)
 			ResolveRequiredComponents (4ms)
-	FinalizeReload (888ms)
+	FinalizeReload (947ms)
 		SetupLoadedEditorAssemblies (0ms)
 			LogAssemblyErrors (3ms)
-			InitializePlatformSupportModulesInManaged (3ms)
-			BeforeProcessingInitializeOnLoad (156ms)
-			ProcessInitializeOnLoadAttributes (281ms)
-			ProcessInitializeOnLoadMethodAttributes (115ms)
-			AfterProcessingInitializeOnLoad (15ms)
-		AwakeInstancesAfterBackupRestoration (27ms)
-Refreshing native plugins compatible for Editor in 3.33 ms, found 3 plugins.
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 4625 unused Assets / (5.8 MB). Loaded Objects now: 5573.
-Memory consumption went from 339.7 MB to 333.9 MB.
-Total: 8.612900 ms (FindLiveObjects: 0.789200 ms CreateObjectMapping: 0.178200 ms MarkObjects: 5.673400 ms  DeleteObjects: 1.822000 ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (155ms)
+			ProcessInitializeOnLoadAttributes (306ms)
+			ProcessInitializeOnLoadMethodAttributes (102ms)
+			AfterProcessingInitializeOnLoad (14ms)
+		AwakeInstancesAfterBackupRestoration (29ms)
+Refreshing native plugins compatible for Editor in 2.44 ms, found 3 plugins.
+Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5023 unused Assets / (5.9 MB). Loaded Objects now: 6052.
+Memory consumption went from 349.0 MB to 343.1 MB.
+Total: 13.969700 ms (FindLiveObjects: 0.814300 ms CreateObjectMapping: 0.716500 ms MarkObjects: 9.071000 ms  DeleteObjects: 3.066800 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
-Refreshing native plugins compatible for Editor in 4.08 ms, found 3 plugins.
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 24 unused Assets / (3.0 MB). Loaded Objects now: 5573.
-Memory consumption went from 338.5 MB to 335.5 MB.
-Total: 11.022300 ms (FindLiveObjects: 1.077400 ms CreateObjectMapping: 0.552800 ms MarkObjects: 8.269900 ms  DeleteObjects: 0.884300 ms)
+Refreshing native plugins compatible for Editor in 2.62 ms, found 3 plugins.
+Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 26 unused Assets / (3.1 MB). Loaded Objects now: 6052.
+Memory consumption went from 347.6 MB to 344.5 MB.
+Total: 11.466700 ms (FindLiveObjects: 0.882000 ms CreateObjectMapping: 0.185000 ms MarkObjects: 8.985900 ms  DeleteObjects: 1.223000 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
-Refreshing native plugins compatible for Editor in 3.70 ms, found 3 plugins.
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 24 unused Assets / (3.0 MB). Loaded Objects now: 5573.
-Memory consumption went from 340.4 MB to 337.4 MB.
-Total: 10.713500 ms (FindLiveObjects: 0.825600 ms CreateObjectMapping: 0.195700 ms MarkObjects: 8.823000 ms  DeleteObjects: 0.702400 ms)
+Refreshing native plugins compatible for Editor in 4.45 ms, found 3 plugins.
+Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 26 unused Assets / (3.1 MB). Loaded Objects now: 6052.
+Memory consumption went from 349.5 MB to 346.4 MB.
+Total: 9.588700 ms (FindLiveObjects: 1.395800 ms CreateObjectMapping: 0.748200 ms MarkObjects: 6.457600 ms  DeleteObjects: 0.827900 ms)
 
 Prepare: number of updated asset objects reloaded= 0
-Editor requested this worker to shutdown with reason: Editor is closing down
+========================================================================
+Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
-AssetImportWorker is now disconnected from the server
-Process exiting
-[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
+Refreshing native plugins compatible for Editor in 3.03 ms, found 3 plugins.
+Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 26 unused Assets / (3.1 MB). Loaded Objects now: 6052.
+Memory consumption went from 351.3 MB to 348.3 MB.
+Total: 9.656900 ms (FindLiveObjects: 0.797300 ms CreateObjectMapping: 0.340600 ms MarkObjects: 7.351700 ms  DeleteObjects: 0.908500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-18T15:04:29.551886Z
+  Time since last request: 3743.13514369999984 seconds.
+  importAddress: GUID: 70dc21e365a1444428878203b9abce24 - Path: Assets/Character/Animator/PlayerCharacter_v2.controller - Importer: PreviewImporter
+Importing 'GUID: 70dc21e365a1444428878203b9abce24 - Path: Assets/Character/Animator/PlayerCharacter_v2.controller - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 70dc21e365a1444428878203b9abce24' -> (Import Result ID: '16aa4a5943313c234a226c8e51e8ae8f') in 0.034 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3b10a30241b4f4b6c58309404ce9a23a DependenciesID=768e04d81b50cc4ace2ad78cd74450e1 StaticDependenciesID=de12b1df4bd60c4d3849a95f3ec3bc99 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.32 ms, found 3 plugins.
+Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 26 unused Assets / (3.1 MB). Loaded Objects now: 6052.
+Memory consumption went from 336.8 MB to 333.7 MB.
+Total: 12.102700 ms (FindLiveObjects: 0.796800 ms CreateObjectMapping: 0.204400 ms MarkObjects: 9.923900 ms  DeleteObjects: 0.981000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-18T15:28:26.5540852Z
+  Time since last request: 1436.9543298000001 seconds.
+  importAddress: GUID: 70dc21e365a1444428878203b9abce24 - Path: Assets/Character/Animator/PlayerCharacter_v2.controller - Importer: PreviewImporter
+Importing 'GUID: 70dc21e365a1444428878203b9abce24 - Path: Assets/Character/Animator/PlayerCharacter_v2.controller - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 70dc21e365a1444428878203b9abce24' -> (Import Result ID: 'b11dcdb4cc701c1bd2c0b0fbf9b5f4c8') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3b10a30241b4f4b6c58309404ce9a23a DependenciesID=294a820f0c6aa1ec19c0ded52fdec323 StaticDependenciesID=88462c6929de679918e2cc08d962e6ce 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 17
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.56 ms, found 3 plugins.
+Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 26 unused Assets / (3.1 MB). Loaded Objects now: 6052.
+Memory consumption went from 336.8 MB to 333.7 MB.
+Total: 8.359400 ms (FindLiveObjects: 0.689100 ms CreateObjectMapping: 0.144800 ms MarkObjects: 6.452000 ms  DeleteObjects: 0.893300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.65 ms, found 3 plugins.
+Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 26 unused Assets / (3.1 MB). Loaded Objects now: 6052.
+Memory consumption went from 338.7 MB to 335.6 MB.
+Total: 9.256800 ms (FindLiveObjects: 0.845600 ms CreateObjectMapping: 0.463800 ms MarkObjects: 6.976400 ms  DeleteObjects: 0.809500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 3.04 ms, found 3 plugins.
+Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 26 unused Assets / (3.1 MB). Loaded Objects now: 6052.
+Memory consumption went from 340.5 MB to 337.4 MB.
+Total: 12.898300 ms (FindLiveObjects: 0.661500 ms CreateObjectMapping: 0.367900 ms MarkObjects: 9.766000 ms  DeleteObjects: 1.783400 ms)
+
+Prepare: number of updated asset objects reloaded= 0

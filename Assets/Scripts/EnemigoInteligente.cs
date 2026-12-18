@@ -53,6 +53,14 @@ public class EnemigoInteligente : MonoBehaviour
             enabled = false;
             return;
         }
+        // Si no se asignó en el Inspector, busca al jugador en la escena.
+        if (targetCharacter == null)
+        {
+            PlayerMovement jugador = FindAnyObjectByType<PlayerMovement>();
+            if (jugador != null) targetCharacter = jugador.transform;
+            else Debug.LogWarning("EnemigoInteligente: no hay targetCharacter ni PlayerMovement en la escena.", this);
+        }
+
         target = posB.position;
         ultimaPosicionPatrulla = transform.position;
     }
@@ -121,12 +129,17 @@ public class EnemigoInteligente : MonoBehaviour
     private void Follower()
     {
         if (targetCharacter == null) return;
-        Vector3 direction = targetCharacter.position - transform.position;
+        // El pivote del personaje está en los pies: se conserva la altura del enemigo
+        // para que no se hunda en el suelo ni suba cuando el jugador salta.
+        Vector3 destino = targetCharacter.position;
+        destino.y = transform.position.y;
+
+        Vector3 direction = destino - transform.position;
         if (direction.sqrMagnitude > minDistnce * minDistnce)
         {
             transform.position = Vector3.MoveTowards(
                 transform.position,
-                targetCharacter.position,
+                destino,
                 velocidadPersecucion * Time.deltaTime
             );
         }

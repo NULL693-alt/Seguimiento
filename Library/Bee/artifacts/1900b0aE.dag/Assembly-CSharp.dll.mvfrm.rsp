@@ -1,4 +1,6 @@
 Library\Bee\artifacts\mvdfrm\Unity.Burst.ref.dll_F30DFA20C0DD1968.mvfrm
+Library\Bee\artifacts\mvdfrm\Unity.Cinemachine.Editor.ref.dll_397E3F004AF07FAF.mvfrm
+Library\Bee\artifacts\mvdfrm\Unity.Cinemachine.ref.dll_77EC0F35C376A022.mvfrm
 Library\Bee\artifacts\mvdfrm\Unity.Collections.Editor.ref.dll_E4491E98C71DB4B4.mvfrm
 Library\Bee\artifacts\mvdfrm\Unity.Collections.Tests.CoreCLR.InternalJobNestedPrivate.ref.dll_C35F259C42248B04.mvfrm
 Library\Bee\artifacts\mvdfrm\Unity.Collections.Tests.CoreCLR.PrivateJobNested.ref.dll_ED7AB9B4EB8AC079.mvfrm
@@ -14,6 +16,7 @@ Library\Bee\artifacts\mvdfrm\Unity.InternalAPIEngineBridge.004.ref.dll_9F91F1CFF
 Library\Bee\artifacts\mvdfrm\Unity.InternalAPIEngineBridge.ObjectDispatcher.Runtime.ref.dll_A1D41508ACC00104.mvfrm
 Library\Bee\artifacts\mvdfrm\Unity.InternalAPIEngineBridge.RenderPipelines.Core.Editor.ref.dll_9BED7CE7214FD91B.mvfrm
 Library\Bee\artifacts\mvdfrm\Unity.InternalAPIEngineBridge.RenderPipelines.Core.Runtime.Shared.ref.dll_5653DD95D72A0F49.mvfrm
+Library\Bee\artifacts\mvdfrm\Unity.Mathematics.ref.dll_E8EFDB1B8D5C174E.mvfrm
 Library\Bee\artifacts\mvdfrm\Unity.PathTracing.Editor.ref.dll_D122108C09459E7C.mvfrm
 Library\Bee\artifacts\mvdfrm\Unity.PathTracing.Runtime.ref.dll_A3836DD8411AE5EF.mvfrm
 Library\Bee\artifacts\mvdfrm\Unity.PlasticSCM.Editor.Assistant.ref.dll_8E2FBDF189F35426.mvfrm
@@ -36,7 +39,10 @@ Library\Bee\artifacts\mvdfrm\Unity.RenderPipelines.Universal.Shaders.ref.dll_946
 Library\Bee\artifacts\mvdfrm\Unity.Rendering.LightTransport.Editor.ref.dll_F96E2A343514CFAE.mvfrm
 Library\Bee\artifacts\mvdfrm\Unity.Rider.Editor.ref.dll_9B5591808ABA37AF.mvfrm
 Library\Bee\artifacts\mvdfrm\Unity.Searcher.Editor.ref.dll_12B7E1785E41BE0E.mvfrm
+Library\Bee\artifacts\mvdfrm\Unity.Settings.Editor.ref.dll_7F5B154C05A780B0.mvfrm
 Library\Bee\artifacts\mvdfrm\Unity.ShaderGraph.Editor.ref.dll_0F50152946DB09D0.mvfrm
+Library\Bee\artifacts\mvdfrm\Unity.Splines.Editor.ref.dll_FBEF939465B2E7A7.mvfrm
+Library\Bee\artifacts\mvdfrm\Unity.Splines.ref.dll_99352414147018AA.mvfrm
 Library\Bee\artifacts\mvdfrm\Unity.SurfaceCache.Runtime.ref.dll_1F80B23B2A61B75D.mvfrm
 Library\Bee\artifacts\mvdfrm\Unity.TextMeshPro.Editor.ref.dll_159E061D77A10B86.mvfrm
 Library\Bee\artifacts\mvdfrm\Unity.TextMeshPro.ref.dll_84A4293DBDD182DB.mvfrm
