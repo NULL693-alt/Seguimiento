@@ -1,0 +1,16 @@
+# Generado por Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Generado por el editor de código
+.vscode/
+.vs/
+.idea/
+*.csproj
+*.sln
+*.slnx
